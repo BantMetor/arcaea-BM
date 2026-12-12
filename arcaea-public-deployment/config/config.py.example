@@ -1,0 +1,69 @@
+import os
+
+
+def _read_secret(secret_name: str, env_name: str) -> str:
+    secret_path = f"/run/secrets/{secret_name}"
+    if os.path.isfile(secret_path):
+        with open(secret_path, "r", encoding="utf-8") as secret_file:
+            return secret_file.read().strip()
+
+    value = os.environ.get(env_name, "").strip()
+    if not value:
+        raise RuntimeError(f"Missing secret: {secret_name} or {env_name}")
+    return value
+
+
+class Config:
+    HOST = "0.0.0.0"
+    PORT = 8080
+    DEPLOY_MODE = "gunicorn"
+    USE_PROXY_FIX = True
+
+    # The official client embeds a version-specific API path prefix.
+    # Keep the original deployment prefix as a harmless fallback.
+    GAME_API_PREFIX = [
+        "/concentrateavailable/43",  # Arcaea 7.1.0c game API
+        "/brieflywingtip/41",  # Arcaea 7.0 / 7.1
+        "/steeptennis/40",     # Arcaea 6.8 / later 6.x
+        "/join/21",
+        "/",                   # clients whose URL rewriter strips the prefix
+    ]
+    ALLOW_APPVERSION = []
+
+    USERNAME = os.environ.get("ARCAEA_ADMIN_USER", "admin")
+    PASSWORD = _read_secret("arcaea_admin_password", "ARCAEA_ADMIN_PASSWORD")
+    SECRET_KEY = _read_secret("arcaea_secret_key", "ARCAEA_SECRET_KEY")
+    API_TOKEN = _read_secret("arcaea_api_token", "ARCAEA_API_TOKEN")
+
+    # Link Play's authentication secret is separate from the main config.
+    # Keep it disabled until both ends have set matching, non-default secrets.
+    SET_LINKPLAY_SERVER_AS_SUB_PROCESS = False
+    LINKPLAY_HOST = ""
+    LINKPLAY_DISPLAY_HOST = ""
+    LINKPLAY_UDP_PORT = 10900
+    LINKPLAY_TCP_PORT = 10901
+
+    DEPLOY_OPTIONS = {
+        "gunicorn": {
+            "bind": "0.0.0.0:8080",
+            "worker_class": "sync",
+            "workers": 1,
+            "threads": 4,
+            "timeout": 30,
+            "certfile": None,
+            "keyfile": None,
+        },
+    }
+
+    SSL_CERT = ""
+    SSL_KEY = ""
+
+    SQLITE_DATABASE_PATH = "/data/arcaea_database.db"
+    SQLITE_LOG_DATABASE_PATH = "/data/arcaea_log.db"
+    SQLITE_DATABASE_DELETED_PATH = "/data/arcaea_database_deleted.db"
+    SQLITE_DATABASE_BACKUP_FOLDER_PATH = "/data/backup/"
+    LOG_FOLDER_PATH = "/logs/"
+
+    USE_CORS = False
+    ALLOW_INFO_LOG = True
+    ALLOW_WARNING_LOG = True

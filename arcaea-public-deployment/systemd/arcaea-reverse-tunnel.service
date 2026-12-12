@@ -1,0 +1,30 @@
+[Unit]
+Description=Reverse SSH tunnel from bm to the public Bantmetor server
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/ssh -N -T \
+    -i /etc/arcaea-tunnel/id_ed25519 \
+    -o BatchMode=yes \
+    -o IdentitiesOnly=yes \
+    -o ExitOnForwardFailure=yes \
+    -o ServerAliveInterval=30 \
+    -o ServerAliveCountMax=3 \
+    -o TCPKeepAlive=yes \
+    -o StrictHostKeyChecking=yes \
+    -o UserKnownHostsFile=/etc/arcaea-tunnel/known_hosts \
+    -R 127.0.0.1:18080:127.0.0.1:8080 \
+    arcaea-tunnel@43.128.47.72
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadOnlyPaths=/etc/arcaea-tunnel
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,39 @@
+arcaea.bantmetor.com {
+	log
+	encode zstd gzip
+
+	handle /brieflywingtip/41/account/oauth {
+		uri strip_suffix /oauth
+		reverse_proxy 127.0.0.1:18080
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:18080
+	}
+
+	header {
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
+
+auth.bantmetor.com {
+	log
+	encode zstd gzip
+
+	handle /brieflywingtip/41/account/oauth {
+		uri strip_suffix /oauth
+		reverse_proxy 127.0.0.1:18080
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:18080
+	}
+
+	header {
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}

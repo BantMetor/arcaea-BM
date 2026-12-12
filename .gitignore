@@ -1,0 +1,39 @@
+# Local game artifacts (APKs are distributed outside Git history)
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+
+# Rebuildable dependencies and caches
+arcaea-client-work/.venv/
+arcaea-client-work/toolchain/
+arcaea-client-work/downloads/
+**/__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local signing/build output
+arcaea-client-work/output/*-unsigned.apk
+arcaea-client-work/output/*-aligned.apk
+
+# Unrelated local backup contents
+/database/
+/project/
+/system/
+
+# IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Runtime secrets and local configuration
+.env
+secrets/
+*.log
+

@@ -1,0 +1,8 @@
+.env
+__pycache__/
+app/
+backups/
+config/config.py
+data/
+logs/
+secrets/

@@ -1,0 +1,20 @@
+[Unit]
+Description=ngrok tunnel for Arcaea-server
+Documentation=https://dashboard.ngrok.com
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+User=bm
+Group=bm
+ExecStart=/usr/local/bin/ngrok http 8080 --url=https://garden-banked-sash.ngrok-free.dev --log=stdout
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
