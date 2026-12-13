@@ -27,6 +27,9 @@ class Config:
     ALLOW_LOGIN_SAME_DEVICE = True
     ALLOW_BAN_MULTIDEVICE_USER_AUTO = False
 
+    # New accounts receive enough memories to buy all four World Extend packs.
+    DEFAULT_MEMORIES = 9000
+
     # The official client embeds a version-specific API path prefix.
     # Keep the original deployment prefix as a harmless fallback.
     GAME_API_PREFIX = [

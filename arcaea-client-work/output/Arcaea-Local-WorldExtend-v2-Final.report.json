@@ -1,0 +1,73 @@
+{
+  "status": "installed-9000-memory-policy-pending-server-deploy",
+  "fixes": [
+    "World Extend packs moved from collab to the Arcaea section",
+    "each existing account receives a one-time 9000 memories grant",
+    "new accounts start with 9000 memories",
+    "World Extend packs remain purchasable with memories",
+    "extend remote songs remain permitted by download authorization after purchase"
+  ],
+  "pack_section": "arcaea",
+  "pack_ids": [
+    "extend",
+    "extend_2",
+    "extend_3",
+    "extend_4"
+  ],
+  "pack_summary": {
+    "extend": {
+      "songs": 48,
+      "local": 30,
+      "remote": 18
+    },
+    "extend_2": {
+      "songs": 48,
+      "local": 17,
+      "remote": 31
+    },
+    "extend_3": {
+      "songs": 48,
+      "local": 13,
+      "remote": 35
+    },
+    "extend_4": {
+      "songs": 49,
+      "local": 6,
+      "remote": 43
+    }
+  },
+  "apk": {
+    "path": "arcaea-client-work/output/Arcaea-Local-WorldExtend-v2-Final.apk",
+    "bytes": 2602178514,
+    "sha256": "B730B19484EC0CB79329566967F58CA327A8056649F8558A9FE2B24F5956821F",
+    "zip_entries": 8417,
+    "crc_test": "passed",
+    "zip32_repair": "passed",
+    "four_byte_alignment": "passed",
+    "signature_v2": true,
+    "signature_v3": true,
+    "device_install": "passed",
+    "device_launch": "passed",
+    "arcaea_section_device_visible": true,
+    "purchase_state": "source-point purchase",
+    "purchase_state_device_visible": true,
+    "device_screenshot": "arcaea-client-work/output/worldextend-v2-device-ready.png"
+  },
+  "server_library": {
+    "path": "arcaea-client-work/output/arcaea-download-library-worldextend-v2.zip",
+    "bytes": 753489837,
+    "sha256": "0268DBF72CE7881EAB94E69A67B911E720455C2F2CF7B8A279CFC3B650836922",
+    "zip_entries": 298,
+    "crc_test": "passed",
+    "songlist_matches_client": true
+  },
+  "server_patch": {
+    "script": "arcaea-public-deployment/patches/patch-worldextend-memory-grant.py",
+    "one_time_grant_script": "arcaea-public-deployment/scripts/grant-9000-memories-once.sh",
+    "source_compile": "passed",
+    "idempotence": "passed",
+    "automatic_from_prepare_source": true,
+    "current_live_server_applied": false,
+    "required_action": "rebuild and restart the Arcaea container on the server"
+  }
+}

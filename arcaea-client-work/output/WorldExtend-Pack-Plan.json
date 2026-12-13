@@ -1,0 +1,2536 @@
+{
+  "generated_at": "2026-12-13T14:40:01.026569+00:00",
+  "input_apk": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Final-ButtonFix3-Previews-aligned.apk",
+  "input_apk_sha256": "68C6A953F260CD9788664AB16C746383FA0ACC250FE3C1CA31DCEE5244E7D9AB",
+  "scope": "planning_only",
+  "candidate_count": 193,
+  "unchanged_original_count": 31,
+  "assignment_policy": {
+    "candidate_source": "all added songs excluding the 31 original IDs",
+    "download_rule": "remote_dl is retained per song",
+    "difficulty_primary": "maximum displayed chart constant",
+    "local_pool_counts": [
+      30,
+      17,
+      13,
+      6
+    ],
+    "remote_pool_counts": [
+      18,
+      31,
+      35,
+      43
+    ],
+    "tie_breaker_order": [
+      "peak constant ascending",
+      "mean constant ascending",
+      "high-chart count ascending",
+      "chart count ascending",
+      "song ID casefold ascending"
+    ]
+  },
+  "hardest_song": {
+    "song_id": "dreamland",
+    "name": "DREAMLAND",
+    "download_required": true,
+    "peak_constant": 15.0,
+    "mean_constant": 15.0,
+    "high_chart_count": 1,
+    "chart_count": 1,
+    "chart_constants": [
+      15.0
+    ],
+    "pack_id": "extend_4"
+  },
+  "packs": [
+    {
+      "order": 1,
+      "pack_id": "extend",
+      "display_name": "World Extend 1",
+      "set_membership": "extend",
+      "purchase": "",
+      "world_unlock": false,
+      "song_count": 48,
+      "local_song_count": 30,
+      "remote_song_count": 18,
+      "difficulty": {
+        "minimum": 8.7,
+        "q1": 9.7,
+        "median": 10.0,
+        "q3": 11.0,
+        "maximum": 11.0,
+        "mean": 10.11
+      },
+      "peak_rating_bands": {
+        "8.7-9.7": 22,
+        "10.0-10.7": 8,
+        "11.0": 18,
+        "11.7-12.7": 0,
+        "13.0-15.0": 0
+      },
+      "songs": [
+        {
+          "song_id": "automatic",
+          "name": "automatic",
+          "download_required": false,
+          "peak_constant": 8.7,
+          "mean_constant": 8.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            8.7
+          ]
+        },
+        {
+          "song_id": "cryc",
+          "name": "Spring Sun Shadow Piano ver",
+          "download_required": false,
+          "peak_constant": 8.7,
+          "mean_constant": 8.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            8.7
+          ]
+        },
+        {
+          "song_id": "demiurge",
+          "name": "Demiurge",
+          "download_required": false,
+          "peak_constant": 8.7,
+          "mean_constant": 8.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            8.7
+          ]
+        },
+        {
+          "song_id": "faded",
+          "name": "Faded",
+          "download_required": false,
+          "peak_constant": 8.7,
+          "mean_constant": 8.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            8.7
+          ]
+        },
+        {
+          "song_id": "bodytalk",
+          "name": "Body Talk",
+          "download_required": false,
+          "peak_constant": 9.0,
+          "mean_constant": 9.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.0
+          ]
+        },
+        {
+          "song_id": "gmgy",
+          "name": "Georgette Me,Georgette You",
+          "download_required": false,
+          "peak_constant": 9.0,
+          "mean_constant": 9.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.0
+          ]
+        },
+        {
+          "song_id": "yulinling",
+          "name": "雨霖铃",
+          "download_required": false,
+          "peak_constant": 9.0,
+          "mean_constant": 9.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.0
+          ]
+        },
+        {
+          "song_id": "fuliauto",
+          "name": "Fuliautoshooter",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.35,
+          "high_chart_count": 0,
+          "chart_count": 2,
+          "chart_constants": [
+            9.7,
+            9.0
+          ]
+        },
+        {
+          "song_id": "concvssion",
+          "name": "Concvssion",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "cry",
+          "name": "Spring Sun Shadow Guitar ver",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "csqn",
+          "name": "C.S.Q.N.",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "fallensquare",
+          "name": "Fallensquare",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "hom",
+          "name": "Halls of mirrors",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "hyalouyne",
+          "name": "Hyalouyne",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "kronos",
+          "name": "Kronos",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "mxj",
+          "name": "迷星叫",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "prison",
+          "name": "Imprisoned XII",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "prologue",
+          "name": "Prologue",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "qingqiu",
+          "name": "青丘",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "realms",
+          "name": "Realms",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "wakeinhour",
+          "name": "Wake in Hour",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "walls",
+          "name": "Walls",
+          "download_required": false,
+          "peak_constant": 9.7,
+          "mean_constant": 9.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            9.7
+          ]
+        },
+        {
+          "song_id": "awake",
+          "name": "Awakening",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "blackknife",
+          "name": "Black Knife",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "chongsheng",
+          "name": "重生",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "confusion",
+          "name": "混乱~confusion",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "derrichter",
+          "name": "Der Richter",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "felys",
+          "name": "felys final remix",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "fuliautobuster",
+          "name": "Fuliautobuster",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "GBCop2",
+          "name": "Girls Band Cry Short Version",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "ad2112112",
+          "name": "ad2112112",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 7.667,
+          "high_chart_count": 1,
+          "chart_count": 3,
+          "chart_constants": [
+            11.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "latentkingdom",
+          "name": "Latent Kingdom",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 7.667,
+          "high_chart_count": 1,
+          "chart_count": 3,
+          "chart_constants": [
+            11.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "symbol1",
+          "name": "Symbol I : FIRE△",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 7.667,
+          "high_chart_count": 1,
+          "chart_count": 3,
+          "chart_constants": [
+            11.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "worldend",
+          "name": "WorldEndLoneliness Rebirth",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 8.5,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            11.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "CHAOS",
+          "name": "CHAOS",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 8.567,
+          "high_chart_count": 1,
+          "chart_count": 3,
+          "chart_constants": [
+            11.0,
+            8.7,
+            6.0
+          ]
+        },
+        {
+          "song_id": "astaroth",
+          "name": "Astaroth",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 9.85,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            11.0,
+            8.7
+          ]
+        },
+        {
+          "song_id": "qzkagorequiem",
+          "name": "QZKago Requiem",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 9.925,
+          "high_chart_count": 2,
+          "chart_count": 4,
+          "chart_constants": [
+            11.0,
+            11.0,
+            9.0,
+            8.7
+          ]
+        },
+        {
+          "song_id": "invisiblefrenzy",
+          "name": "Invisible Frenzy",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 10.85,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            11.0,
+            10.7
+          ]
+        },
+        {
+          "song_id": "atrr",
+          "name": "Absolute Disorder",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "bangingstrike",
+          "name": "Banging Strike",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "crosssoul",
+          "name": "Cross Soul",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "daat",
+          "name": "DA'AT-first seeker",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "distortedfate",
+          "name": "Distorted Fate（Cut Phase）",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "dreamaway",
+          "name": "Dream Away",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "eligos",
+          "name": "eligos",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "endtime",
+          "name": "endtime",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "eot",
+          "name": "Essence of Twilight",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "Eternity Break",
+          "name": "Eternity Break",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "pack_id": "extend_2",
+      "display_name": "World Extend 2",
+      "set_membership": "extend_2",
+      "purchase": "",
+      "world_unlock": false,
+      "song_count": 48,
+      "local_song_count": 17,
+      "remote_song_count": 31,
+      "difficulty": {
+        "minimum": 10.0,
+        "q1": 10.0,
+        "median": 11.0,
+        "q3": 11.7,
+        "maximum": 12.0,
+        "mean": 10.956
+      },
+      "peak_rating_bands": {
+        "8.7-9.7": 0,
+        "10.0-10.7": 17,
+        "11.0": 15,
+        "11.7-12.7": 16,
+        "13.0-15.0": 0
+      },
+      "songs": [
+        {
+          "song_id": "il",
+          "name": "il-artificial",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "incompleteone",
+          "name": "Incomplete the one",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "lostdesire",
+          "name": "Lost Desire",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "ourai",
+          "name": "Ourai",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "ouverture",
+          "name": "Ouverture",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "rip",
+          "name": "R.I.P.",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "silhouettedance",
+          "name": "silhouettedance",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "surrender",
+          "name": "Surrender",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "swansong",
+          "name": "swan song",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "valsqotch",
+          "name": "Valsqotch",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "yinakong",
+          "name": "壱雫空",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "Yukari_Wilddances",
+          "name": "Yukari_Wilddances",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "无人区",
+          "name": "無人区",
+          "download_required": false,
+          "peak_constant": 10.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.0
+          ]
+        },
+        {
+          "song_id": "rain150",
+          "name": "RAIN",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 8.775,
+          "high_chart_count": 0,
+          "chart_count": 4,
+          "chart_constants": [
+            10.7,
+            9.7,
+            8.7,
+            6.0
+          ]
+        },
+        {
+          "song_id": "galacticwarzone",
+          "name": "Galactic Warzone",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.35,
+          "high_chart_count": 0,
+          "chart_count": 2,
+          "chart_constants": [
+            10.7,
+            10.0
+          ]
+        },
+        {
+          "song_id": "nameless",
+          "name": "Nameless Passion（Extend）",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.35,
+          "high_chart_count": 0,
+          "chart_count": 2,
+          "chart_constants": [
+            10.7,
+            10.0
+          ]
+        },
+        {
+          "song_id": "ts",
+          "name": "Tojika Sekai",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.35,
+          "high_chart_count": 0,
+          "chart_count": 2,
+          "chart_constants": [
+            10.7,
+            10.0
+          ]
+        },
+        {
+          "song_id": "everlastingrain",
+          "name": "EverLastingRain",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "final",
+          "name": "Final Dancer",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "freedom",
+          "name": "FREEDOM DiVE",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "GBCop",
+          "name": "Girls Band Cry",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "hailstone",
+          "name": "Hailstone",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "hydra",
+          "name": "Hydra",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "i",
+          "name": "i",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "igallta",
+          "name": "igallta",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "II",
+          "name": "II",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "killkiss",
+          "name": "KillKiSS",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "kkss",
+          "name": "KillKiSS special ver",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "ksolution",
+          "name": "KZUNE solution",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "lyrith",
+          "name": "lyriths puzzle",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "mashup",
+          "name": "Arcaea Mashup",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "noir",
+          "name": "Noir",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "skymusic",
+          "name": "天球のMusica",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 8.85,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            11.7,
+            6.0
+          ]
+        },
+        {
+          "song_id": "designant",
+          "name": "designant",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 10.025,
+          "high_chart_count": 1,
+          "chart_count": 4,
+          "chart_constants": [
+            11.7,
+            10.7,
+            9.0,
+            8.7
+          ]
+        },
+        {
+          "song_id": "poc",
+          "name": "power of courage",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.35,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            11.7,
+            11.0
+          ]
+        },
+        {
+          "song_id": "666",
+          "name": "666",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "flylikeyou",
+          "name": "fly like you",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "lst",
+          "name": "Reverenced Flower",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "mobius",
+          "name": "MOBIUS",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "ob",
+          "name": "code：oblivion",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "PRAGMATISM -RESURRECTION-",
+          "name": "PRAGMATISM -RESURRECTION-",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "speculation",
+          "name": "speculation",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "speculation2",
+          "name": "Speculation Normal ver",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "valhallazero",
+          "name": "Valhalla：0",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "国士无双",
+          "name": "国士无双",
+          "download_required": true,
+          "peak_constant": 11.7,
+          "mean_constant": 11.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.7
+          ]
+        },
+        {
+          "song_id": "worldsendloneliness",
+          "name": "WorldEndLoneliness",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 8.0,
+          "high_chart_count": 1,
+          "chart_count": 3,
+          "chart_constants": [
+            12.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "ark",
+          "name": "Ark",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            12.0,
+            10.0
+          ]
+        },
+        {
+          "song_id": "endtime3",
+          "name": "endtime rebirth",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            12.0,
+            10.0
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "pack_id": "extend_3",
+      "display_name": "World Extend 3",
+      "set_membership": "extend_3",
+      "purchase": "",
+      "world_unlock": false,
+      "song_count": 48,
+      "local_song_count": 13,
+      "remote_song_count": 35,
+      "difficulty": {
+        "minimum": 10.7,
+        "q1": 10.7,
+        "median": 12.0,
+        "q3": 12.0,
+        "maximum": 12.7,
+        "mean": 11.585
+      },
+      "peak_rating_bands": {
+        "8.7-9.7": 0,
+        "10.0-10.7": 13,
+        "11.0": 10,
+        "11.7-12.7": 25,
+        "13.0-15.0": 0
+      },
+      "songs": [
+        {
+          "song_id": "321",
+          "name": "Destruction 321",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "acheron",
+          "name": "Acheron",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "alea jacta est!",
+          "name": "alea jacta est!",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "antagonism",
+          "name": "Antagonism",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "avmjc",
+          "name": "Ave Mujica",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "catastrophe",
+          "name": "Catastrophe",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "disorder",
+          "name": "Disorder",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "hope",
+          "name": "field of hope and dream",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "lilly",
+          "name": "lilly",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "n00",
+          "name": "N00",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "nonbreath",
+          "name": "Nonbreath",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "protoflicker",
+          "name": "Protoflicker",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "raputa",
+          "name": "raputa",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "paradise",
+          "name": "Paradise",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "picasso",
+          "name": "Picasso",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "rain",
+          "name": "Rain Shower",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "ramen",
+          "name": "Ramen is GOD",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "rising",
+          "name": "Rising in the Horizon",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "rr",
+          "name": "Rrhar'il",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "sat",
+          "name": "SATELLITE",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "scb",
+          "name": "诗超绊",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "self",
+          "name": "self-dissociation",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "Stardust Ray",
+          "name": "Stardust Ray",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "adust",
+          "name": "Angel Dust",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 11.5,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            12.0,
+            11.0
+          ]
+        },
+        {
+          "song_id": "aca",
+          "name": "Aether Crest：Celestial",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "AlterStrife",
+          "name": "Alter//Strife",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "bismuth",
+          "name": "Bismuth",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "breachoffaith",
+          "name": "Breach of Faith",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "deicide",
+          "name": "Deicide",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "Dys",
+          "name": "Dyscontrolled Galaxy",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "ejjjjj",
+          "name": "Einherjar Jooooker",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "ghv",
+          "name": "Grey Heaven",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "ifishit",
+          "name": "#confl1ef",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "makear",
+          "name": "MAKEAR",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "melodiniq",
+          "name": "Melodiniq",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "sun",
+          "name": "Dear father",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "tempest",
+          "name": "tempestissimo",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "ttf24",
+          "name": "ttf24",
+          "download_required": true,
+          "peak_constant": 12.0,
+          "mean_constant": 12.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.0
+          ]
+        },
+        {
+          "song_id": "qlifact",
+          "name": "Qlifact",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 11.2,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            12.7,
+            9.7
+          ]
+        },
+        {
+          "song_id": "calamity",
+          "name": "calamity fortune",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 11.567,
+          "high_chart_count": 2,
+          "chart_count": 3,
+          "chart_constants": [
+            12.7,
+            12.0,
+            10.0
+          ]
+        },
+        {
+          "song_id": "amn",
+          "name": "Amnehilesie",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.2,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            12.7,
+            11.7
+          ]
+        },
+        {
+          "song_id": "60s",
+          "name": "60s",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "abysschaos",
+          "name": "Abysschaos",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "elis",
+          "name": "elis",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "grabinschriftdergotter",
+          "name": "Grabinschrift der Gotter",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "hypnotize",
+          "name": "hypnotize",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "littleman",
+          "name": "LittleMan",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "lostrequiem",
+          "name": "Lost Requiem",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "pack_id": "extend_4",
+      "display_name": "World Extend 4",
+      "set_membership": "extend_4",
+      "purchase": "",
+      "world_unlock": false,
+      "song_count": 49,
+      "local_song_count": 6,
+      "remote_song_count": 43,
+      "difficulty": {
+        "minimum": 10.7,
+        "q1": 11.0,
+        "median": 13.0,
+        "q3": 13.7,
+        "maximum": 15.0,
+        "mean": 12.476
+      },
+      "peak_rating_bands": {
+        "8.7-9.7": 0,
+        "10.0-10.7": 6,
+        "11.0": 14,
+        "11.7-12.7": 4,
+        "13.0-15.0": 25
+      },
+      "songs": [
+        {
+          "song_id": "sigma",
+          "name": "sigma",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "solips",
+          "name": "solips",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "stardustray",
+          "name": "Stardust Ray Rebirth",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "timelimit",
+          "name": "Timelimit",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "XL",
+          "name": "XL-more dance",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "XL2",
+          "name": "XL-most dance",
+          "download_required": false,
+          "peak_constant": 10.7,
+          "mean_constant": 10.7,
+          "high_chart_count": 0,
+          "chart_count": 1,
+          "chart_constants": [
+            10.7
+          ]
+        },
+        {
+          "song_id": "testifystory",
+          "name": "Testify story ver",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "toy",
+          "name": "玩具协奏曲",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "tymt",
+          "name": "TiamaT F minor",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "Vindication",
+          "name": "Vindication",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "virtus",
+          "name": "ViRTUS",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "viyellasmelancholy",
+          "name": "Viyella's Melancholy",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "worldsendblackbox",
+          "name": "WorldEndBlackbox",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "x",
+          "name": "Xterfusion",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "xi",
+          "name": "系",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "zijie",
+          "name": "zijie+++",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            11.0
+          ]
+        },
+        {
+          "song_id": "135s",
+          "name": "Fire 135s",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "song_id": "kks",
+          "name": "KillKiSS op ver",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "song_id": "LePorteur",
+          "name": "Le Porteur d’Ombre",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "song_id": "immaculate",
+          "name": "Immaculate",
+          "download_required": true,
+          "peak_constant": 11.0,
+          "mean_constant": 11.0,
+          "high_chart_count": 3,
+          "chart_count": 3,
+          "chart_constants": [
+            11.0,
+            11.0,
+            11.0
+          ]
+        },
+        {
+          "song_id": "qi",
+          "name": "WI'SH-upward with God",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "reflection",
+          "name": "REFLECTION",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "solitarydream",
+          "name": "Solitary Dream",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "vs",
+          "name": "Void Shader",
+          "download_required": true,
+          "peak_constant": 12.7,
+          "mean_constant": 12.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            12.7
+          ]
+        },
+        {
+          "song_id": "stasis",
+          "name": "Stasis",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 9.5,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            13.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "supernova",
+          "name": "SUPERNOVA",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 10.775,
+          "high_chart_count": 2,
+          "chart_count": 4,
+          "chart_constants": [
+            13.0,
+            11.7,
+            9.7,
+            8.7
+          ]
+        },
+        {
+          "song_id": "signal",
+          "name": "signal",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 12.85,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            13.0,
+            12.7
+          ]
+        },
+        {
+          "song_id": "devil",
+          "name": "The Devil Incarnate",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 13.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.0
+          ]
+        },
+        {
+          "song_id": "fallencut",
+          "name": "Fallen Symphony（cut ver）",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 13.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.0
+          ]
+        },
+        {
+          "song_id": "jf",
+          "name": "Jungfaud",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 13.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.0
+          ]
+        },
+        {
+          "song_id": "roquira",
+          "name": "RoquiRa Between Life and Death",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 13.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.0
+          ]
+        },
+        {
+          "song_id": "wv",
+          "name": "WorldVanquisher",
+          "download_required": true,
+          "peak_constant": 13.0,
+          "mean_constant": 13.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.0
+          ]
+        },
+        {
+          "song_id": "br",
+          "name": "Blastic Roixtc",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "discordia",
+          "name": "Discordia",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "ds",
+          "name": "Duplicity Shade",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "roa",
+          "name": "Rite of Ascendancy",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "snowdown",
+          "name": "Snow Down",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "the prophet's gear",
+          "name": "The Prophet's Gear",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "untrodden",
+          "name": "Untrodden Retribution",
+          "download_required": true,
+          "peak_constant": 13.7,
+          "mean_constant": 13.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            13.7
+          ]
+        },
+        {
+          "song_id": "xx",
+          "name": "Xaleid◆scopiX",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 10.0,
+          "high_chart_count": 1,
+          "chart_count": 2,
+          "chart_constants": [
+            14.0,
+            6.0
+          ]
+        },
+        {
+          "song_id": "DF",
+          "name": "Distorted Fate(Full Phase)",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 12.85,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            14.0,
+            11.7
+          ]
+        },
+        {
+          "song_id": "eom",
+          "name": "Echoes of Memoria",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 12.85,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            14.0,
+            11.7
+          ]
+        },
+        {
+          "song_id": "forsakentale",
+          "name": "Forsaken Tale",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 13.85,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            14.0,
+            13.7
+          ]
+        },
+        {
+          "song_id": "MALKUTH -The Last Ruler of Terrestrials",
+          "name": "MALKUTH -The Last Ruler of Terrestrials",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 13.85,
+          "high_chart_count": 2,
+          "chart_count": 2,
+          "chart_constants": [
+            14.0,
+            13.7
+          ]
+        },
+        {
+          "song_id": "10dan",
+          "name": "ten dan test",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 14.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            14.0
+          ]
+        },
+        {
+          "song_id": "lycoris",
+          "name": "Lycoris",
+          "download_required": true,
+          "peak_constant": 14.0,
+          "mean_constant": 14.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            14.0
+          ]
+        },
+        {
+          "song_id": "endtimetb",
+          "name": "endtime techno break",
+          "download_required": true,
+          "peak_constant": 14.7,
+          "mean_constant": 14.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            14.7
+          ]
+        },
+        {
+          "song_id": "ukvibro",
+          "name": "UKvirbro",
+          "download_required": true,
+          "peak_constant": 14.7,
+          "mean_constant": 14.7,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            14.7
+          ]
+        },
+        {
+          "song_id": "dreamland",
+          "name": "DREAMLAND",
+          "download_required": true,
+          "peak_constant": 15.0,
+          "mean_constant": 15.0,
+          "high_chart_count": 1,
+          "chart_count": 1,
+          "chart_constants": [
+            15.0
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "候选歌曲全部且仅分配一次": true,
+    "曲包数量差不超过1": true,
+    "每包同时包含免下载和需下载歌曲": true,
+    "曲包均难度严格递增": true,
+    "曲包Q1严格递增": true,
+    "曲包中位难度严格递增": true,
+    "曲包Q3严格递增": true,
+    "曲包最高定数严格递增": true,
+    "全局最难曲位于extend_4": true
+  }
+}

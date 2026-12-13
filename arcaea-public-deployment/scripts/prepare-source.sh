@@ -13,4 +13,7 @@ fi
 git -C "${SOURCE_DIR}" fetch --depth 1 origin "${PINNED_COMMIT}"
 git -C "${SOURCE_DIR}" checkout --detach "${PINNED_COMMIT}"
 
+python3 "${ROOT_DIR}/patches/patch-worldextend-memory-grant.py" \
+    "${SOURCE_DIR}/latest version"
+
 printf 'Arcaea source is ready at %s (%s)\n' "${SOURCE_DIR}" "${PINNED_COMMIT}"
