@@ -1,0 +1,1958 @@
+{
+  "generated_at": "2026-12-13T01:25:28.915066+00:00",
+  "input": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Static-Library.apk",
+  "input_sha256": "09F1EFEB3F51FF8FC3832CE7AC634B5F73DB1644053D141F93A4245BB0490D95",
+  "output_unsigned": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Static-Library-Rated-unsigned.apk",
+  "output_unsigned_bytes": 3212884159,
+  "output_unsigned_sha256": "CB8F267DFF5436E2DCC2E9CA3CDA8A806B8F237BA02328FED45615FA4C7B79B6",
+  "removed_signature_entries": 0,
+  "changed_song_count": 193,
+  "changed_difficulty_count": 243,
+  "changes": [
+    {
+      "song_id": "bangingstrike",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "disorder",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "antagonism",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "Stardust Ray",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "derrichter",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "fallencut",
+      "rating_class": 2,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "lostrequiem",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "signal",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "signal",
+      "rating_class": 3,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "qzkagorequiem",
+      "rating_class": 0,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "qzkagorequiem",
+      "rating_class": 1,
+      "old_rating": 3,
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    {
+      "song_id": "qzkagorequiem",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "qzkagorequiem",
+      "rating_class": 4,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "concvssion",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "il",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "faded",
+      "rating_class": 2,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "confusion",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "crosssoul",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "lyrith",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "swansong",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "incompleteone",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "flylikeyou",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "noir",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "Dys",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "fuliautobuster",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "valsqotch",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "valhallazero",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "astaroth",
+      "rating_class": 1,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "astaroth",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "dreamaway",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "hydra",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "ark",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "ark",
+      "rating_class": 4,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "timelimit",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "distortedfate",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "makear",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "bismuth",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "ramen",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "Eternity Break",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "qlifact",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "qlifact",
+      "rating_class": 4,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "everlastingrain",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "ghv",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "sat",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "rain",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "lst",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "ts",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "ts",
+      "rating_class": 4,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "awake",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "walls",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "rising",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "rr",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "135s",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "135s",
+      "rating_class": 4,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "hom",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "fuliauto",
+      "rating_class": 2,
+      "old_rating": 3,
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    {
+      "song_id": "fuliauto",
+      "rating_class": 4,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "ejjjjj",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "nameless",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "nameless",
+      "rating_class": 4,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "forsakentale",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "forsakentale",
+      "rating_class": 4,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "daat",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "qi",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "bodytalk",
+      "rating_class": 2,
+      "old_rating": 3,
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    {
+      "song_id": "mobius",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "tempest",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "kronos",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "catastrophe",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "blackknife",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "eom",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "eom",
+      "rating_class": 4,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "321",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "supernova",
+      "rating_class": 0,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "supernova",
+      "rating_class": 1,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "supernova",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "supernova",
+      "rating_class": 4,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "paradise",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "rip",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "final",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "untrodden",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "devil",
+      "rating_class": 2,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "n00",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "XL",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "XL2",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "hyalouyne",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "deicide",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "galacticwarzone",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "galacticwarzone",
+      "rating_class": 4,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "freedom",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "surrender",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "solitarydream",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "picasso",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "littleman",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "sun",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "stasis",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "stasis",
+      "rating_class": 2,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "DF",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "DF",
+      "rating_class": 4,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "10dan",
+      "rating_class": 2,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "atrr",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "killkiss",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "cry",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "cryc",
+      "rating_class": 2,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "kks",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "kks",
+      "rating_class": 4,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "yinakong",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "mxj",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "scb",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "roa",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "xx",
+      "rating_class": 2,
+      "old_rating": 1,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "xx",
+      "rating_class": 4,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "adust",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "adust",
+      "rating_class": 4,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "grabinschriftdergotter",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "breachoffaith",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "solips",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "II",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "CHAOS",
+      "rating_class": 0,
+      "old_rating": 1,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "CHAOS",
+      "rating_class": 1,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "CHAOS",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "x",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "tymt",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "hailstone",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "vs",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "lycoris",
+      "rating_class": 2,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "yulinling",
+      "rating_class": 2,
+      "old_rating": 3,
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    {
+      "song_id": "elis",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "sigma",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "chongsheng",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "MALKUTH -The Last Ruler of Terrestrials",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "MALKUTH -The Last Ruler of Terrestrials",
+      "rating_class": 4,
+      "old_rating": 14,
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    {
+      "song_id": "the prophet's gear",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "hypnotize",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "viyellasmelancholy",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "alea jacta est!",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "felys",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "LePorteur",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "LePorteur",
+      "rating_class": 4,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "rain150",
+      "rating_class": 0,
+      "old_rating": 1,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "rain150",
+      "rating_class": 1,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "rain150",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "rain150",
+      "rating_class": 4,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "eligos",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "automatic",
+      "rating_class": 2,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "ouverture",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "Yukari_Wilddances",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "silhouettedance",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "wakeinhour",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "igallta",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "fallensquare",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "speculation",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "kkss",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "xi",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "jf",
+      "rating_class": 2,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "GBCop",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "GBCop2",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "invisiblefrenzy",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "invisiblefrenzy",
+      "rating_class": 4,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "ksolution",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "reflection",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "testifystory",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "qingqiu",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "abysschaos",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "demiurge",
+      "rating_class": 2,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "eot",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "zijie",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "br",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "latentkingdom",
+      "rating_class": 0,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "latentkingdom",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "latentkingdom",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "wv",
+      "rating_class": 2,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "mashup",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "dreamland",
+      "rating_class": 2,
+      "old_rating": 16,
+      "display_rating": 15,
+      "rating_plus": false,
+      "chart_const": 15.0
+    },
+    {
+      "song_id": "calamity",
+      "rating_class": 1,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "calamity",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "calamity",
+      "rating_class": 4,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "i",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "protoflicker",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "worldend",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "worldend",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "AlterStrife",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "raputa",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "endtime",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "Vindication",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "csqn",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "国士无双",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "stardustray",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "worldsendblackbox",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "lilly",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "prologue",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "无人区",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "virtus",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "speculation2",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "realms",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "lostdesire",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "toy",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "ds",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "ourai",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "melodiniq",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "designant",
+      "rating_class": 0,
+      "old_rating": 2,
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    {
+      "song_id": "designant",
+      "rating_class": 1,
+      "old_rating": 3,
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    {
+      "song_id": "designant",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "designant",
+      "rating_class": 4,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "PRAGMATISM -RESURRECTION-",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "hope",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "avmjc",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "self",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "endtime3",
+      "rating_class": 2,
+      "old_rating": 5,
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    {
+      "song_id": "endtime3",
+      "rating_class": 4,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "endtimetb",
+      "rating_class": 2,
+      "old_rating": 15,
+      "display_rating": 14,
+      "rating_plus": true,
+      "chart_const": 14.7
+    },
+    {
+      "song_id": "ob",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "aca",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "acheron",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "666",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "ukvibro",
+      "rating_class": 2,
+      "old_rating": 15,
+      "display_rating": 14,
+      "rating_plus": true,
+      "chart_const": 14.7
+    },
+    {
+      "song_id": "poc",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "poc",
+      "rating_class": 4,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "immaculate",
+      "rating_class": 1,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "immaculate",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "immaculate",
+      "rating_class": 4,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "gmgy",
+      "rating_class": 2,
+      "old_rating": 3,
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    {
+      "song_id": "prison",
+      "rating_class": 2,
+      "old_rating": 4,
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    {
+      "song_id": "skymusic",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "skymusic",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "symbol1",
+      "rating_class": 0,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "symbol1",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "symbol1",
+      "rating_class": 2,
+      "old_rating": 8,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "nonbreath",
+      "rating_class": 2,
+      "old_rating": 6,
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    {
+      "song_id": "60s",
+      "rating_class": 2,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "amn",
+      "rating_class": 2,
+      "old_rating": 9,
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    {
+      "song_id": "amn",
+      "rating_class": 4,
+      "old_rating": 11,
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    {
+      "song_id": "snowdown",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "discordia",
+      "rating_class": 2,
+      "old_rating": 13,
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    {
+      "song_id": "ad2112112",
+      "rating_class": 0,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "ad2112112",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "ad2112112",
+      "rating_class": 2,
+      "old_rating": 7,
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    {
+      "song_id": "ttf24",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "roquira",
+      "rating_class": 2,
+      "old_rating": 12,
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    {
+      "song_id": "worldsendloneliness",
+      "rating_class": 0,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "worldsendloneliness",
+      "rating_class": 1,
+      "old_rating": 0,
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    {
+      "song_id": "worldsendloneliness",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    {
+      "song_id": "ifishit",
+      "rating_class": 2,
+      "old_rating": 10,
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    }
+  ],
+  "server_json": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Static-Library.server.json"
+}

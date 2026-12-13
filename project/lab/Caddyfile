@@ -1,0 +1,44 @@
+bantmetor.com, www.bantmetor.com {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+
+	header {
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
+
+auth.43-128-47-72.sslip.io {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:9000
+
+	header {
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
+
+bbs.43-128-47-72.sslip.io {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8080
+
+	header {
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
+
+mail.43-128-47-72.sslip.io {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8025
+
+	header {
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}

@@ -1,0 +1,44 @@
+<%- include("partials/head") %>
+    <%- include("partials/site-header") %>
+
+    <main class="journal-shell archive-shell">
+      <header class="simple-page-heading">
+        <p class="section-marker">全部记录</p>
+        <h1>归档</h1>
+        <p>按时间回望这座观测站留下的信号。</p>
+      </header>
+
+      <div class="archive-grid">
+        <section class="archive-years">
+          <% archive.forEach((group) => { %>
+            <section class="archive-year">
+              <h2><%= group.year %></h2>
+              <div class="archive-lines">
+                <% group.posts.forEach((post) => { %>
+                  <a href="/blog/<%= post.slug %>">
+                    <time datetime="<%= post.date %>"><%= post.displayDate %></time>
+                    <span><%= post.title %></span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                <% }) %>
+              </div>
+            </section>
+          <% }) %>
+        </section>
+
+        <aside class="archive-tags">
+          <h2>标签</h2>
+          <% tags.forEach((tag) => { %>
+            <a href="/blog?tag=<%= encodeURIComponent(tag.name) %>">
+              <span><%= tag.name %></span>
+              <span><%= tag.count %></span>
+            </a>
+          <% }) %>
+        </aside>
+      </div>
+    </main>
+
+    <%- include("partials/site-footer") %>
+    <script src="/site.js?v=<%= stylesVersion %>" defer></script>
+  </body>
+</html>

@@ -6,6 +6,9 @@
 完整打包记录、踩坑和后续加谱说明见
 [CLIENT-PACKAGING.md](CLIENT-PACKAGING.md)。
 
+大 APK 构建、定数修改和下载型曲库拆分步骤见
+[BUILD-AND-DOWNLOAD-LIBRARY.md](BUILD-AND-DOWNLOAD-LIBRARY.md)。
+
 删除服务器下载歌曲的完整实现、原生补丁偏移和真机验证记录见
 [DELETE-DOWNLOADED-SONGS-HANDOFF.md](DELETE-DOWNLOADED-SONGS-HANDOFF.md)。
 

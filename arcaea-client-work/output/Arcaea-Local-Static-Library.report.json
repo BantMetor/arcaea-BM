@@ -1,0 +1,2212 @@
+{
+  "generated_at": "2026-12-13T00:36:58.867267+00:00",
+  "dry_run": false,
+  "input": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-NoDownloads-Final.apk",
+  "input_sha256": "B3C509B684FCDB27179DDBDA266A8982263E9519B191F8CAA7589340423EE287",
+  "library": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\to-do-songs\\songs",
+  "library_song_count": 196,
+  "current_song_count": 31,
+  "added_song_count": 193,
+  "skipped_song_count": 3,
+  "final_song_count": 224,
+  "next_free_idx": 224,
+  "background_identical": 174,
+  "background_new": 83,
+  "background_conflicts": [],
+  "background_fallback_count": 0,
+  "asset_entry_count": 905,
+  "asset_bytes": 1380578198,
+  "added_songs": [
+    {
+      "id": "bangingstrike",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "aterlbus",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4014946
+    },
+    {
+      "id": "disorder",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5078827
+    },
+    {
+      "id": "antagonism",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3796454
+    },
+    {
+      "id": "Stardust Ray",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lamia",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8444753
+    },
+    {
+      "id": "derrichter",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2489378
+    },
+    {
+      "id": "fallencut",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "pentiment",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10868259
+    },
+    {
+      "id": "lostrequiem",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "apophenia",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 32975363
+    },
+    {
+      "id": "signal",
+      "status": "ADDED",
+      "charts": [
+        2,
+        3
+      ],
+      "background": "apophenia",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 7572817
+    },
+    {
+      "id": "qzkagorequiem",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "background": "base_conflict",
+      "background_fallback": false,
+      "files": 7,
+      "bytes": 7261026
+    },
+    {
+      "id": "concvssion",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2216032
+    },
+    {
+      "id": "il",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3247611
+    },
+    {
+      "id": "faded",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3370701
+    },
+    {
+      "id": "confusion",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2004024
+    },
+    {
+      "id": "crosssoul",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "base_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3928708
+    },
+    {
+      "id": "lyrith",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "aterlbus",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5246806
+    },
+    {
+      "id": "swansong",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "aterlbus",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4731425
+    },
+    {
+      "id": "incompleteone",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "base_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3956733
+    },
+    {
+      "id": "flylikeyou",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2401296
+    },
+    {
+      "id": "noir",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4920113
+    },
+    {
+      "id": "Dys",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "designant",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2260715
+    },
+    {
+      "id": "fuliautobuster",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4046745
+    },
+    {
+      "id": "valsqotch",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3304999
+    },
+    {
+      "id": "valhallazero",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "base_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6764844
+    },
+    {
+      "id": "astaroth",
+      "status": "ADDED",
+      "charts": [
+        1,
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 4519690
+    },
+    {
+      "id": "dreamaway",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5377754
+    },
+    {
+      "id": "hydra",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3146803
+    },
+    {
+      "id": "ark",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "aterlbus",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 8843878
+    },
+    {
+      "id": "timelimit",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5711259
+    },
+    {
+      "id": "distortedfate",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8130129
+    },
+    {
+      "id": "makear",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gou",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3466876
+    },
+    {
+      "id": "bismuth",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 15577629
+    },
+    {
+      "id": "ramen",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "maimai_boss",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5206176
+    },
+    {
+      "id": "Eternity Break",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "ongeki_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4085828
+    },
+    {
+      "id": "qlifact",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "ongeki_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 6453023
+    },
+    {
+      "id": "everlastingrain",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "yugamu",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 12865749
+    },
+    {
+      "id": "ghv",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "aegleseeker_grey",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 13093808
+    },
+    {
+      "id": "sat",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "magnolia",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 17013152
+    },
+    {
+      "id": "rain",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "omatsuri_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 13459692
+    },
+    {
+      "id": "lst",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "rotaeno_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7248600
+    },
+    {
+      "id": "ts",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "magnolia",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 16184141
+    },
+    {
+      "id": "awake",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "magnolia",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2673558
+    },
+    {
+      "id": "walls",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "magnolia",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2199230
+    },
+    {
+      "id": "rising",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "modelista",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2819442
+    },
+    {
+      "id": "rr",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "tiferet",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 11041412
+    },
+    {
+      "id": "135s",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "chuni-ikazuchi",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 6555765
+    },
+    {
+      "id": "hom",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "tiferet",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4104758
+    },
+    {
+      "id": "fuliauto",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "chuni-ikazuchi",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 5373841
+    },
+    {
+      "id": "ejjjjj",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gou",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8433782
+    },
+    {
+      "id": "nameless",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "base_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 12566544
+    },
+    {
+      "id": "forsakentale",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "touhou_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 11985986
+    },
+    {
+      "id": "daat",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "chuni-ikazuchi",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9769958
+    },
+    {
+      "id": "qi",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "tanoc_red",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2907411
+    },
+    {
+      "id": "bodytalk",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "cytus_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4569415
+    },
+    {
+      "id": "mobius",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "wacca_boss",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4751934
+    },
+    {
+      "id": "tempest",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "tempestissimo_red",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3620643
+    },
+    {
+      "id": "kronos",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "tempestissimo",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10021957
+    },
+    {
+      "id": "catastrophe",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "tempestissimo_red",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9124932
+    },
+    {
+      "id": "blackknife",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "black_knife",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3981482
+    },
+    {
+      "id": "eom",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "eom",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 16457055
+    },
+    {
+      "id": "321",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "321",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 23320771
+    },
+    {
+      "id": "supernova",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "background": "supernova",
+      "background_fallback": false,
+      "files": 7,
+      "bytes": 3704954
+    },
+    {
+      "id": "paradise",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "paradise",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7717239
+    },
+    {
+      "id": "rip",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "aegleseeker_grey",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6464838
+    },
+    {
+      "id": "final",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8129626
+    },
+    {
+      "id": "untrodden",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "testify",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6231503
+    },
+    {
+      "id": "devil",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gou",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4667740
+    },
+    {
+      "id": "n00",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2406005
+    },
+    {
+      "id": "XL",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "supernova",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5720363
+    },
+    {
+      "id": "XL2",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "supernova",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7960882
+    },
+    {
+      "id": "hyalouyne",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "single2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9238086
+    },
+    {
+      "id": "deicide",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "temptation",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6275838
+    },
+    {
+      "id": "galacticwarzone",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "wacca_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 7401461
+    },
+    {
+      "id": "freedom",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "wacca_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7613022
+    },
+    {
+      "id": "surrender",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "maimai_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4188878
+    },
+    {
+      "id": "solitarydream",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "solitary",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4666359
+    },
+    {
+      "id": "picasso",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lanota-light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2913586
+    },
+    {
+      "id": "littleman",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "littleman",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3477972
+    },
+    {
+      "id": "sun",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "littleman",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6486467
+    },
+    {
+      "id": "stasis",
+      "status": "ADDED",
+      "charts": [
+        1,
+        2
+      ],
+      "background": "quon",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 8085915
+    },
+    {
+      "id": "DF",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "cytus_boss",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 8700234
+    },
+    {
+      "id": "10dan",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7730720
+    },
+    {
+      "id": "atrr",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "pentiment",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7031120
+    },
+    {
+      "id": "killkiss",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "pentiment",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 1756205
+    },
+    {
+      "id": "cry",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10552312
+    },
+    {
+      "id": "cryc",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5691986
+    },
+    {
+      "id": "kks",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 4782091
+    },
+    {
+      "id": "yinakong",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5014062
+    },
+    {
+      "id": "mxj",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "mygo",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3466423
+    },
+    {
+      "id": "scb",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "mygo",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10497277
+    },
+    {
+      "id": "roa",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "roa",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 11116803
+    },
+    {
+      "id": "xx",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "vs",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 10904053
+    },
+    {
+      "id": "adust",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "littleman",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 10141147
+    },
+    {
+      "id": "grabinschriftdergotter",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "littleman",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 16310800
+    },
+    {
+      "id": "breachoffaith",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lephon",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4393395
+    },
+    {
+      "id": "solips",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lephon",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7451129
+    },
+    {
+      "id": "II",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gc_buchigire",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 15305653
+    },
+    {
+      "id": "CHAOS",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2
+      ],
+      "background": "cytus_boss",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 3444288
+    },
+    {
+      "id": "x",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "x",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8904019
+    },
+    {
+      "id": "tymt",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "x",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5542908
+    },
+    {
+      "id": "hailstone",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "x",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3576886
+    },
+    {
+      "id": "vs",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "reflection",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7755377
+    },
+    {
+      "id": "lycoris",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "ephemeral_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3145571
+    },
+    {
+      "id": "yulinling",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "ephemeral_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2517452
+    },
+    {
+      "id": "elis",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4026952
+    },
+    {
+      "id": "sigma",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "omatsuri_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3913740
+    },
+    {
+      "id": "chongsheng",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "littleman",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 17377364
+    },
+    {
+      "id": "MALKUTH -The Last Ruler of Terrestrials",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "gou",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 6709612
+    },
+    {
+      "id": "the prophet's gear",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "omatsuri_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5757888
+    },
+    {
+      "id": "hypnotize",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5227109
+    },
+    {
+      "id": "viyellasmelancholy",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "arcanaeden",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2436642
+    },
+    {
+      "id": "alea jacta est!",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "eden_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4492519
+    },
+    {
+      "id": "felys",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7242486
+    },
+    {
+      "id": "LePorteur",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "orz",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 2329211
+    },
+    {
+      "id": "rain150",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "background": "rain",
+      "background_fallback": false,
+      "files": 7,
+      "bytes": 2485247
+    },
+    {
+      "id": "eligos",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "wacca_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2271736
+    },
+    {
+      "id": "automatic",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "modelista",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6083239
+    },
+    {
+      "id": "ouverture",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "wacca_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8749272
+    },
+    {
+      "id": "Yukari_Wilddances",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "omatsuri_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8475071
+    },
+    {
+      "id": "silhouettedance",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "omatsuri_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4556724
+    },
+    {
+      "id": "wakeinhour",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "omatsuri_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4515614
+    },
+    {
+      "id": "igallta",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3536960
+    },
+    {
+      "id": "fallensquare",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "littleman",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7666804
+    },
+    {
+      "id": "speculation",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 1504349
+    },
+    {
+      "id": "kkss",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "kks",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 1943690
+    },
+    {
+      "id": "xi",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "maimai_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7301947
+    },
+    {
+      "id": "jf",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "maimai_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5278599
+    },
+    {
+      "id": "GBCop",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "GBC",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7890253
+    },
+    {
+      "id": "GBCop2",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "GBC",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2513215
+    },
+    {
+      "id": "invisiblefrenzy",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "wacca_boss",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 7336317
+    },
+    {
+      "id": "ksolution",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "rei_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8771393
+    },
+    {
+      "id": "reflection",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "reflection",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 11145413
+    },
+    {
+      "id": "testifystory",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "testify",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7810073
+    },
+    {
+      "id": "qingqiu",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "reflection",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5349601
+    },
+    {
+      "id": "abysschaos",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lanota-conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9192342
+    },
+    {
+      "id": "demiurge",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lanota-light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 19940827
+    },
+    {
+      "id": "eot",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "finale_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3924727
+    },
+    {
+      "id": "zijie",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "finale_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5586376
+    },
+    {
+      "id": "br",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "finale_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3622091
+    },
+    {
+      "id": "latentkingdom",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2
+      ],
+      "background": "arcanaeden",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 3557380
+    },
+    {
+      "id": "wv",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "arcanaeden",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6651165
+    },
+    {
+      "id": "mashup",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "solitarydream",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 11703399
+    },
+    {
+      "id": "dreamland",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "reflection",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2340992
+    },
+    {
+      "id": "calamity",
+      "status": "ADDED",
+      "charts": [
+        1,
+        2,
+        4
+      ],
+      "background": "finale_light",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 5776878
+    },
+    {
+      "id": "i",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "arcanaeden",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 11127617
+    },
+    {
+      "id": "protoflicker",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lanota-conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10104622
+    },
+    {
+      "id": "worldend",
+      "status": "ADDED",
+      "charts": [
+        1,
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 8887754
+    },
+    {
+      "id": "AlterStrife",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gou",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 18427997
+    },
+    {
+      "id": "raputa",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gc_buchigire",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2988570
+    },
+    {
+      "id": "endtime",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2366148
+    },
+    {
+      "id": "Vindication",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3913819
+    },
+    {
+      "id": "csqn",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "finale_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3161833
+    },
+    {
+      "id": "国士无双",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "pentiment",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3726348
+    },
+    {
+      "id": "stardustray",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lamia",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4718378
+    },
+    {
+      "id": "worldsendblackbox",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "maimai_boss",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2742591
+    },
+    {
+      "id": "lilly",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3484307
+    },
+    {
+      "id": "prologue",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "dynamix_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 5068159
+    },
+    {
+      "id": "无人区",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "dynamix_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4262314
+    },
+    {
+      "id": "virtus",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "dynamix_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7441510
+    },
+    {
+      "id": "speculation2",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "dynamix_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2979047
+    },
+    {
+      "id": "realms",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "eden_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3509947
+    },
+    {
+      "id": "lostdesire",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "eden_boss",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4072823
+    },
+    {
+      "id": "toy",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "eden_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3861950
+    },
+    {
+      "id": "ds",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "eden_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9717557
+    },
+    {
+      "id": "ourai",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "mygo",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8007206
+    },
+    {
+      "id": "melodiniq",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "gou",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4190844
+    },
+    {
+      "id": "designant",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "background": "designant",
+      "background_fallback": false,
+      "files": 7,
+      "bytes": 5127249
+    },
+    {
+      "id": "PRAGMATISM -RESURRECTION-",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "designant",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6887494
+    },
+    {
+      "id": "hope",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "lanota-conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 6382383
+    },
+    {
+      "id": "avmjc",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "eden_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 8308283
+    },
+    {
+      "id": "self",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "dynamix_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9699501
+    },
+    {
+      "id": "endtime3",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 2035986
+    },
+    {
+      "id": "endtimetb",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 7193083
+    },
+    {
+      "id": "ob",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "321",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10282584
+    },
+    {
+      "id": "aca",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "chunithmnew_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3060732
+    },
+    {
+      "id": "acheron",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alterego",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9950124
+    },
+    {
+      "id": "666",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alterego",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 2029174
+    },
+    {
+      "id": "ukvibro",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3015879
+    },
+    {
+      "id": "poc",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "gc_buchigire",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 4161487
+    },
+    {
+      "id": "immaculate",
+      "status": "ADDED",
+      "charts": [
+        1,
+        2,
+        4
+      ],
+      "background": "alice_light",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 7169050
+    },
+    {
+      "id": "gmgy",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3083869
+    },
+    {
+      "id": "prison",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3434667
+    },
+    {
+      "id": "skymusic",
+      "status": "ADDED",
+      "charts": [
+        1,
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 7269452
+    },
+    {
+      "id": "symbol1",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 9458169
+    },
+    {
+      "id": "nonbreath",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "alice_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4339779
+    },
+    {
+      "id": "60s",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "protogalaxy",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 3074275
+    },
+    {
+      "id": "amn",
+      "status": "ADDED",
+      "charts": [
+        2,
+        4
+      ],
+      "background": "pentiment",
+      "background_fallback": false,
+      "files": 5,
+      "bytes": 3497707
+    },
+    {
+      "id": "snowdown",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "maimai_light",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 9927438
+    },
+    {
+      "id": "discordia",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "byd_2_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 10170593
+    },
+    {
+      "id": "ad2112112",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2
+      ],
+      "background": "aterlbus",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 4165283
+    },
+    {
+      "id": "ttf24",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "testify",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4050264
+    },
+    {
+      "id": "roquira",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "rq",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 13133791
+    },
+    {
+      "id": "worldsendloneliness",
+      "status": "ADDED",
+      "charts": [
+        0,
+        1,
+        2
+      ],
+      "background": "base_conflict",
+      "background_fallback": false,
+      "files": 6,
+      "bytes": 3470065
+    },
+    {
+      "id": "ifishit",
+      "status": "ADDED",
+      "charts": [
+        2
+      ],
+      "background": "vs_conflict",
+      "background_fallback": false,
+      "files": 4,
+      "bytes": 4225237
+    }
+  ],
+  "skipped_songs": [
+    {
+      "id": "arcahv",
+      "status": "KEPT_EXISTING"
+    },
+    {
+      "id": "lostcivilization",
+      "status": "KEPT_EXISTING"
+    },
+    {
+      "id": "tutorial",
+      "status": "SKIPPED_SPECIAL"
+    }
+  ],
+  "removed_signature_entries": 3,
+  "output_unsigned": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Static-Library-unsigned.apk",
+  "output_unsigned_sha256": "A7EA4F7E4720BE16D46ABF4902504422673F1B13FA47791FE2E44A3213AE97AA",
+  "output_unsigned_bytes": 3212884122
+}

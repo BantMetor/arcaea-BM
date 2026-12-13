@@ -1,0 +1,83 @@
+<%- include("partials/head") %>
+    <%- include("partials/site-header") %>
+
+    <main class="journal-shell">
+      <section class="journal-masthead">
+        <div>
+          <p class="section-marker">记录 / <%= selectedTag || "全部" %></p>
+          <h1>边界之后，<br />记录仍在发生。</h1>
+        </div>
+        <p class="journal-summary">
+          关于设计、代码、系统与日常观察。这里保存完整的文章，也保存还没有完全成形的想法。
+        </p>
+      </section>
+
+      <% if (notice) { %>
+        <p class="page-notice" role="status"><%= notice %></p>
+      <% } %>
+
+      <% if (leadPost) { %>
+        <section class="lead-entry" aria-labelledby="lead-entry-title">
+          <div class="entry-meta">
+            <span><%= leadPost.displayDate %></span>
+            <span><%= leadPost.readingMinutes %> 分钟阅读</span>
+          </div>
+          <div class="lead-entry-main">
+            <p class="section-marker">置顶记录</p>
+            <h2 id="lead-entry-title">
+              <a href="/blog/<%= leadPost.slug %>"><%= leadPost.title %></a>
+            </h2>
+            <p><%= leadPost.description %></p>
+            <a class="read-link" href="/blog/<%= leadPost.slug %>">阅读全文</a>
+          </div>
+        </section>
+
+        <% if (posts.length > 0) { %>
+          <section class="post-index" aria-labelledby="post-index-title">
+            <div class="index-heading">
+              <h2 id="post-index-title">更早的记录</h2>
+              <span><%= posts.length %> 篇</span>
+            </div>
+            <% posts.forEach((post) => { %>
+              <article class="post-row">
+                <time datetime="<%= post.date %>"><%= post.displayDate %></time>
+                <div class="post-row-copy">
+                  <h3><a href="/blog/<%= post.slug %>"><%= post.title %></a></h3>
+                  <p><%= post.description %></p>
+                </div>
+                <div class="post-row-tags">
+                  <% post.tags.forEach((tag) => { %>
+                    <a href="/blog?tag=<%= encodeURIComponent(tag) %>"><%= tag %></a>
+                  <% }) %>
+                  <span><%= post.readingMinutes %> 分钟</span>
+                </div>
+              </article>
+            <% }) %>
+          </section>
+        <% } %>
+      <% } else { %>
+        <div class="empty-archive">
+          <p class="section-marker">空信号</p>
+          <h2>这里暂时没有文章。</h2>
+          <a href="/blog">返回全部记录</a>
+        </div>
+      <% } %>
+
+      <% if (tags.length > 0) { %>
+        <aside class="tag-directory" aria-labelledby="tag-directory-title">
+          <h2 id="tag-directory-title">索引标签</h2>
+          <div class="tag-list">
+            <% tags.forEach((tag) => { %>
+              <a href="/blog?tag=<%= encodeURIComponent(tag.name) %>">
+                <%= tag.name %><sup><%= tag.count %></sup>
+              </a>
+            <% }) %>
+          </div>
+        </aside>
+      <% } %>
+    </main>
+
+    <%- include("partials/site-footer") %>
+    <script src="/site.js?v=<%= stylesVersion %>" defer></script>
+  </body>
+</html>

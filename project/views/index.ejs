@@ -1,0 +1,52 @@
+<%- include("partials/head") %>
+    <canvas id="gravity-canvas" aria-hidden="true"></canvas>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="landing-vignette" aria-hidden="true"></div>
+
+    <header class="landing-header">
+      <a class="site-brand" href="/" aria-label="Bantmetor 入口">
+        <span class="brand-symbol" aria-hidden="true"></span>
+        <span><%= siteName %></span>
+      </a>
+      <div class="landing-header-tools">
+        <p class="landing-coordinate">观测站 001 / 边界之外</p>
+        <button
+          class="theme-toggle"
+          type="button"
+          data-theme-toggle
+          aria-label="切换到浅色模式"
+          aria-pressed="false"
+          title="切换到浅色模式"
+        >
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="landing-hero">
+      <p class="landing-kicker">一篇篇尚未坍缩的记录</p>
+      <h1><span>越过</span><span>事件视界</span></h1>
+      <p class="landing-intro">
+        拖动，扰动这里的引力。<br />
+        进入之后，光会安静下来。
+      </p>
+      <a class="enter-site" href="/blog">
+        <span>进入观测站</span>
+        <span class="enter-site-mark" aria-hidden="true">↘</span>
+      </a>
+    </main>
+
+    <p class="drag-hint">
+      <span aria-hidden="true">+</span>
+      拖动场景，观察粒子如何偏离轨道
+    </p>
+
+    <noscript>
+      <p class="no-script-message">
+        动态场景需要 JavaScript。<a href="/blog">直接进入博客</a>。
+      </p>
+    </noscript>
+
+    <script type="module" src="/landing.js?v=<%= stylesVersion %>"></script>
+  </body>
+</html>

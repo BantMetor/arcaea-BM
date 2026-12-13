@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080607" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="<%= pageDescription %>" />
+    <title><%= pageTitle ? `${pageTitle} / ${siteName}` : siteName %></title>
+    <script src="/theme.js?v=<%= stylesVersion %>"></script>
+    <link rel="stylesheet" href="/styles.css?v=<%= stylesVersion %>" />
+    <% if (bodyClass === "page-article") { %>
+      <link
+        rel="stylesheet"
+        href="/vendor/katex/katex.min.css?v=<%= stylesVersion %>"
+      />
+    <% } %>
+  </head>
+  <body class="<%= bodyClass %>">

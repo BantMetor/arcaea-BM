@@ -1,0 +1,34 @@
+<header class="site-header">
+  <a class="site-brand" href="/blog" aria-label="Bantmetor 首页">
+    <span class="brand-symbol" aria-hidden="true"></span>
+    <span><%= siteName %></span>
+  </a>
+
+  <nav class="site-nav" aria-label="主导航">
+    <a href="/blog" <%- activeSection === "journal" ? 'aria-current="page"' : "" %>>记录</a>
+    <a href="/archive" <%- activeSection === "archive" ? 'aria-current="page"' : "" %>>归档</a>
+    <a href="/about" <%- activeSection === "about" ? 'aria-current="page"' : "" %>>关于</a>
+    <% if (currentUser) { %>
+      <span class="nav-identity" title="<%= currentUser.role === "admin" ? "管理员" : "已登录" %>">
+        @<%= currentUser.username %>
+      </span>
+      <form class="nav-logout" action="/logout" method="post">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+        <button type="submit">退出</button>
+      </form>
+    <% } else { %>
+      <a href="/login?next=<%= encodeURIComponent(currentUrl) %>">登录</a>
+    <% } %>
+    <a class="gateway-link" href="/">入口</a>
+    <button
+      class="theme-toggle"
+      type="button"
+      data-theme-toggle
+      aria-label="切换到浅色模式"
+      aria-pressed="false"
+      title="切换到浅色模式"
+    >
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </nav>
+</header>

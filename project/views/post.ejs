@@ -1,0 +1,174 @@
+<%- include("partials/head") %>
+    <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+    <%- include("partials/site-header") %>
+
+    <main class="article-shell">
+      <header class="article-masthead">
+        <a class="article-back" href="/blog">← 返回记录</a>
+        <div class="article-meta">
+          <time datetime="<%= post.date %>"><%= post.displayDate %></time>
+          <span><%= post.readingMinutes %> 分钟阅读</span>
+        </div>
+        <h1><%= post.title %></h1>
+        <p class="article-deck"><%= post.description %></p>
+        <div class="article-tags">
+          <% post.tags.forEach((tag) => { %>
+            <a href="/blog?tag=<%= encodeURIComponent(tag) %>"><%= tag %></a>
+          <% }) %>
+        </div>
+      </header>
+
+      <div class="article-layout">
+        <aside class="article-margin" aria-hidden="true">
+          <span>BANTMETOR</span>
+          <span><%= post.date %></span>
+        </aside>
+
+        <article class="article-content">
+          <%- post.html %>
+        </article>
+
+        <% if (post.toc.length > 0) { %>
+          <aside class="article-toc" aria-labelledby="toc-title">
+            <h2 id="toc-title">本文目录</h2>
+            <nav aria-label="文章目录">
+              <% post.toc.forEach((item) => { %>
+                <a
+                  href="#<%= item.id %>"
+                  class="<%= item.depth === 3 ? "toc-subitem" : "" %>"
+                ><%= item.text %></a>
+              <% }) %>
+            </nav>
+          </aside>
+        <% } %>
+      </div>
+
+      <section class="echoes" id="echoes" aria-labelledby="echoes-title">
+        <header class="echoes-heading">
+          <div>
+            <p class="section-marker">观测回声</p>
+            <h2 id="echoes-title">共振与回应</h2>
+            <p>喜欢这篇记录，或者留下一个能被后来者读到的想法。</p>
+          </div>
+          <dl class="echo-counts">
+            <div>
+              <dt>共振</dt>
+              <dd><%= engagement.likeCount %></dd>
+            </div>
+            <div>
+              <dt>回应</dt>
+              <dd><%= engagement.comments.length %></dd>
+            </div>
+          </dl>
+        </header>
+
+        <% if (notice) { %>
+          <p class="page-notice" role="status"><%= notice %></p>
+        <% } %>
+        <% if (error) { %>
+          <p class="page-error" role="alert"><%= error %></p>
+        <% } %>
+
+        <div class="echo-actions">
+          <% if (currentUser) { %>
+            <form action="/blog/<%= post.slug %>/like" method="post">
+              <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+              <button
+                class="echo-like <%= engagement.likedByViewer ? "is-active" : "" %>"
+                type="submit"
+              >
+                <span aria-hidden="true"><%= engagement.likedByViewer ? "✦" : "＋" %></span>
+                <%= engagement.likedByViewer ? "取消共振" : "加入共振" %>
+              </button>
+            </form>
+          <% } else { %>
+            <a
+              class="echo-login-link"
+              href="/login?next=<%= encodeURIComponent(`/blog/${post.slug}#echoes`) %>"
+            >登录后加入共振</a>
+          <% } %>
+          <span class="echo-identity">
+            <% if (currentUser) { %>
+              以 @<%= currentUser.username %> 的身份参与
+            <% } else { %>
+              游客可以阅读全部内容
+            <% } %>
+          </span>
+        </div>
+
+        <section class="comment-compose" aria-labelledby="comment-compose-title">
+          <h3 id="comment-compose-title">留下回应</h3>
+          <% if (currentUser) { %>
+            <form action="/blog/<%= post.slug %>/comments" method="post">
+              <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+              <label for="comment-body">回应内容</label>
+              <textarea
+                id="comment-body"
+                name="body"
+                maxlength="1000"
+                rows="5"
+                required
+                placeholder="写下具体、友善、值得保留的想法。"
+              ></textarea>
+              <div class="comment-compose-foot">
+                <span>最多 1000 个字符，20 秒后可以再次回应。</span>
+                <button type="submit">留下回应</button>
+              </div>
+            </form>
+          <% } else { %>
+            <div class="comment-guest">
+              <p>登录后可评论和点赞。阅读文章不需要账号。</p>
+              <div>
+                <a href="/login?next=<%= encodeURIComponent(`/blog/${post.slug}#echoes`) %>">登录</a>
+                <a href="/register?next=<%= encodeURIComponent(`/blog/${post.slug}#echoes`) %>">建立账号</a>
+              </div>
+            </div>
+          <% } %>
+        </section>
+
+        <% if (engagement.comments.length > 0) { %>
+          <ol class="echo-comments">
+            <% engagement.comments.forEach((comment) => { %>
+              <li>
+                <header>
+                  <strong>@<%= comment.username %></strong>
+                  <time datetime="<%= comment.createdAt %>"><%= comment.displayTime %></time>
+                </header>
+                <p><%= comment.body %></p>
+                <% if (comment.canDelete) { %>
+                  <form action="/comments/<%= comment.id %>/hide" method="post">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+                    <button type="submit">移除</button>
+                  </form>
+                <% } %>
+              </li>
+            <% }) %>
+          </ol>
+        <% } else { %>
+          <p class="echo-empty">还没有回应。第一篇留言会从这里开始。</p>
+        <% } %>
+      </section>
+
+      <nav class="article-pagination" aria-label="文章导航">
+        <% if (navigation.older) { %>
+          <a href="/blog/<%= navigation.older.slug %>">
+            <span>上一篇</span>
+            <strong><%= navigation.older.title %></strong>
+          </a>
+        <% } else { %>
+          <span></span>
+        <% } %>
+
+        <% if (navigation.newer) { %>
+          <a class="pagination-next" href="/blog/<%= navigation.newer.slug %>">
+            <span>下一篇</span>
+            <strong><%= navigation.newer.title %></strong>
+          </a>
+        <% } %>
+      </nav>
+    </main>
+
+    <%- include("partials/site-footer") %>
+    <script src="/site.js?v=<%= stylesVersion %>" defer></script>
+  </body>
+</html>

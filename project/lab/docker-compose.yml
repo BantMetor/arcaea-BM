@@ -1,0 +1,161 @@
+name: scumaker-lab
+
+services:
+  auth-postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${AUTH_DB_NAME:-authentik}
+      POSTGRES_USER: ${AUTH_DB_USER:-authentik}
+      POSTGRES_PASSWORD: ${AUTH_DB_PASSWORD:?required}
+    volumes:
+      - auth-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -d ${AUTH_DB_NAME:-authentik} -U ${AUTH_DB_USER:-authentik}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - lab
+
+  authentik-server:
+    image: ghcr.io/goauthentik/server:2026.8.6
+    command: server
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      AUTHENTIK_POSTGRESQL__HOST: auth-postgres
+      AUTHENTIK_POSTGRESQL__NAME: ${AUTH_DB_NAME:-authentik}
+      AUTHENTIK_POSTGRESQL__USER: ${AUTH_DB_USER:-authentik}
+      AUTHENTIK_POSTGRESQL__PASSWORD: ${AUTH_DB_PASSWORD}
+      AUTHENTIK_ERROR_REPORTING__ENABLED: "false"
+      AUTHENTIK_DISABLE_UPDATE_CHECK: "true"
+      AUTHENTIK_DISABLE_STARTUP_ANALYTICS: "true"
+    depends_on:
+      auth-postgres:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:9000:9000"
+    shm_size: 256mb
+    volumes:
+      - ./data/auth-media:/data
+      - ./data/auth-templates:/templates
+    networks:
+      - lab
+
+  authentik-worker:
+    image: ghcr.io/goauthentik/server:2026.8.6
+    command: worker
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      AUTHENTIK_POSTGRESQL__HOST: auth-postgres
+      AUTHENTIK_POSTGRESQL__NAME: ${AUTH_DB_NAME:-authentik}
+      AUTHENTIK_POSTGRESQL__USER: ${AUTH_DB_USER:-authentik}
+      AUTHENTIK_POSTGRESQL__PASSWORD: ${AUTH_DB_PASSWORD}
+      AUTHENTIK_ERROR_REPORTING__ENABLED: "false"
+      AUTHENTIK_DISABLE_UPDATE_CHECK: "true"
+      AUTHENTIK_DISABLE_STARTUP_ANALYTICS: "true"
+    depends_on:
+      auth-postgres:
+        condition: service_healthy
+    shm_size: 128mb
+    volumes:
+      - ./data/auth-media:/data
+      - ./data/auth-templates:/templates
+    networks:
+      - lab
+
+  forum-postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${FORUM_DB_NAME:-discourse}
+      POSTGRES_USER: ${FORUM_DB_USER:-discourse}
+      POSTGRES_PASSWORD: ${FORUM_DB_PASSWORD:?required}
+    volumes:
+      - forum-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -d ${FORUM_DB_NAME:-discourse} -U ${FORUM_DB_USER:-discourse}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - lab
+
+  forum-redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "96mb", "--maxmemory-policy", "allkeys-lru"]
+    networks:
+      - lab
+
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    environment:
+      MP_MAX_MESSAGES: "500"
+      MP_DATABASE: /data/mailpit.db
+    volumes:
+      - ./data/mailpit:/data
+    ports:
+      - "127.0.0.1:8025:8025"
+    networks:
+      - lab
+
+  discourse:
+    image: discourse/discourse:latest
+    restart: unless-stopped
+    environment:
+      DISCOURSE_HOSTNAME: ${FORUM_HOST}
+      DISCOURSE_PORT: "443"
+      DISCOURSE_DEVELOPER_EMAILS: ${FORUM_ADMIN_EMAIL}
+      DISCOURSE_DB_HOST: forum-postgres
+      DISCOURSE_DB_PORT: "5432"
+      DISCOURSE_DB_NAME: ${FORUM_DB_NAME:-discourse}
+      DISCOURSE_DB_USERNAME: ${FORUM_DB_USER:-discourse}
+      DISCOURSE_DB_PASSWORD: ${FORUM_DB_PASSWORD}
+      DISCOURSE_REDIS_HOST: forum-redis
+      DISCOURSE_REDIS_PORT: "6379"
+      DISCOURSE_SMTP_ADDRESS: mailpit
+      DISCOURSE_SMTP_PORT: "1025"
+      DISCOURSE_SMTP_DOMAIN: ${LAB_MAIL_DOMAIN}
+      DISCOURSE_NOTIFICATION_EMAIL: noreply@${LAB_MAIL_DOMAIN}
+      DISCOURSE_SMTP_ENABLE_START_TLS: "false"
+      DISCOURSE_SMTP_OPENSSL_VERIFY_MODE: none
+      RAILS_ENV: production
+      UNICORN_WORKERS: "1"
+      UNICORN_SIDEKIQS: "1"
+      DISCOURSE_DB_POOL: "5"
+      CREATE_DB_ON_BOOT: "1"
+      MIGRATE_ON_BOOT: "1"
+      PRECOMPILE_ON_BOOT: "1"
+      DISABLE_LETSENCRYPT: "1"
+      RUBY_GC_HEAP_GROWTH_MAX_SLOTS: "20000"
+      RUBY_GC_HEAP_INIT_SLOTS: "200000"
+    depends_on:
+      forum-postgres:
+        condition: service_healthy
+      forum-redis:
+        condition: service_started
+      mailpit:
+        condition: service_started
+    ports:
+      - "127.0.0.1:8080:80"
+    shm_size: 256mb
+    volumes:
+      - ./data/discourse:/shared
+    networks:
+      - lab
+
+networks:
+  lab:
+    name: scumaker-lab
+
+volumes:
+  auth-postgres-data:
+    name: scumaker-lab-auth-postgres
+  forum-postgres-data:
+    name: scumaker-lab-forum-postgres

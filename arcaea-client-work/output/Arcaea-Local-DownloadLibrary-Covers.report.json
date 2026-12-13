@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-13T02:51:27.881725+00:00",
+  "input": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-DownloadLibrary.apk",
+  "input_sha256": "158CAE747CC12118421F0ED4A9B47318E1C8BAD55897CFBC56D6894D6BA924BE",
+  "remote_song_count": 127,
+  "cover_alias_entries": 254,
+  "preview_entries": 127,
+  "removed_signature_entries": 0,
+  "output_unsigned": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-DownloadLibrary-Covers-unsigned.apk",
+  "output_unsigned_bytes": 2549949610,
+  "output_unsigned_sha256": "5DE9B522C8CD1013D9B61B474C80AA9B654DE3680E7DA6EEF234FE9609B63628"
+}

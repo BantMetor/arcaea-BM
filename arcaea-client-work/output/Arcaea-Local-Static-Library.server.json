@@ -1,0 +1,2110 @@
+{
+  "generated_at": "2026-12-13T01:25:23.223235+00:00",
+  "source_apk": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Static-Library.apk",
+  "source_apk_sha256": "09F1EFEB3F51FF8FC3832CE7AC634B5F73DB1644053D141F93A4245BB0490D95",
+  "rating_map": {
+    "0": {
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    "1": {
+      "display_rating": 6,
+      "rating_plus": false,
+      "chart_const": 6.0
+    },
+    "2": {
+      "display_rating": 8,
+      "rating_plus": true,
+      "chart_const": 8.7
+    },
+    "3": {
+      "display_rating": 9,
+      "rating_plus": false,
+      "chart_const": 9.0
+    },
+    "4": {
+      "display_rating": 9,
+      "rating_plus": true,
+      "chart_const": 9.7
+    },
+    "5": {
+      "display_rating": 10,
+      "rating_plus": false,
+      "chart_const": 10.0
+    },
+    "6": {
+      "display_rating": 10,
+      "rating_plus": true,
+      "chart_const": 10.7
+    },
+    "7": {
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    "8": {
+      "display_rating": 11,
+      "rating_plus": false,
+      "chart_const": 11.0
+    },
+    "9": {
+      "display_rating": 11,
+      "rating_plus": true,
+      "chart_const": 11.7
+    },
+    "10": {
+      "display_rating": 12,
+      "rating_plus": false,
+      "chart_const": 12.0
+    },
+    "11": {
+      "display_rating": 12,
+      "rating_plus": true,
+      "chart_const": 12.7
+    },
+    "12": {
+      "display_rating": 13,
+      "rating_plus": false,
+      "chart_const": 13.0
+    },
+    "13": {
+      "display_rating": 13,
+      "rating_plus": true,
+      "chart_const": 13.7
+    },
+    "14": {
+      "display_rating": 14,
+      "rating_plus": false,
+      "chart_const": 14.0
+    },
+    "15": {
+      "display_rating": 14,
+      "rating_plus": true,
+      "chart_const": 14.7
+    },
+    "16": {
+      "display_rating": 15,
+      "rating_plus": false,
+      "chart_const": 15.0
+    }
+  },
+  "songs": [
+    {
+      "song_id": "sayonarahatsukoi",
+      "name": "Sayonara Hatsukoi",
+      "rating_pst": 10,
+      "rating_prs": 40,
+      "rating_ftr": 70,
+      "rating_byn": -10,
+      "rating_etr": 80
+    },
+    {
+      "song_id": "lostcivilization",
+      "name": "Lost Civilization",
+      "rating_pst": 40,
+      "rating_prs": 70,
+      "rating_ftr": 90,
+      "rating_byn": 97,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "rise",
+      "name": "Rise",
+      "rating_pst": 20,
+      "rating_prs": 40,
+      "rating_ftr": 77,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "fairytale",
+      "name": "Fairytale",
+      "rating_pst": 10,
+      "rating_prs": 30,
+      "rating_ftr": 70,
+      "rating_byn": 90,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "snowwhite",
+      "name": "Snow White",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 80,
+      "rating_byn": 97,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "shadesoflight",
+      "name": "Shades of Light in a Transcendent Realm",
+      "rating_pst": 30,
+      "rating_prs": 60,
+      "rating_ftr": 80,
+      "rating_byn": 90,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "vexaria",
+      "name": "Vexaria",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 70,
+      "rating_byn": 90,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "dement",
+      "name": "Dement ~after legend~",
+      "rating_pst": 30,
+      "rating_prs": 60,
+      "rating_ftr": 77,
+      "rating_byn": 97,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "dandelion",
+      "name": "Dandelion",
+      "rating_pst": 20,
+      "rating_prs": 60,
+      "rating_ftr": 80,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "infinityheaven",
+      "name": "Infinity Heaven",
+      "rating_pst": 10,
+      "rating_prs": 50,
+      "rating_ftr": 77,
+      "rating_byn": 90,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "brandnewworld",
+      "name": "Brand new world",
+      "rating_pst": 20,
+      "rating_prs": 40,
+      "rating_ftr": 77,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "chronostasis",
+      "name": "Chronostasis",
+      "rating_pst": 30,
+      "rating_prs": 70,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "clotho",
+      "name": "Clotho and the stargazer",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 77,
+      "rating_byn": -10,
+      "rating_etr": 87
+    },
+    {
+      "song_id": "onelastdrive",
+      "name": "One Last Drive",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 80,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "reinvent",
+      "name": "Reinvent",
+      "rating_pst": 20,
+      "rating_prs": 60,
+      "rating_ftr": 80,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "inkarusi",
+      "name": "inkar-usi",
+      "rating_pst": 20,
+      "rating_prs": 40,
+      "rating_ftr": 77,
+      "rating_byn": 90,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "purgatorium",
+      "name": "Purgatorium",
+      "rating_pst": 20,
+      "rating_prs": 60,
+      "rating_ftr": 80,
+      "rating_byn": 90,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "grimheart",
+      "name": "Grimheart",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "senkyou",
+      "name": "Senkyou",
+      "rating_pst": 30,
+      "rating_prs": 50,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "worldexecuteme",
+      "name": "world.execute(me);",
+      "rating_pst": 30,
+      "rating_prs": 50,
+      "rating_ftr": 80,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "oblivia",
+      "name": "Oblivia",
+      "rating_pst": 30,
+      "rating_prs": 50,
+      "rating_ftr": 80,
+      "rating_byn": 97,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "arcahv",
+      "name": "Arcahv",
+      "rating_pst": 40,
+      "rating_prs": 77,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "sakurafubuki",
+      "name": "Sakura Fubuki",
+      "rating_pst": 30,
+      "rating_prs": 60,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "dialnote",
+      "name": "Dialnote",
+      "rating_pst": 30,
+      "rating_prs": 60,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "remindthesouls",
+      "name": "Remind the Souls (Short Version)",
+      "rating_pst": 30,
+      "rating_prs": 70,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "theformula",
+      "name": "The Formula",
+      "rating_pst": 30,
+      "rating_prs": 60,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "jingle",
+      "name": "Jingle",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 77,
+      "rating_byn": -10,
+      "rating_etr": 90
+    },
+    {
+      "song_id": "epicurus",
+      "name": "Hidden Rainbows of Epicurus",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 70,
+      "rating_byn": -10,
+      "rating_etr": 87
+    },
+    {
+      "song_id": "satisfaction",
+      "name": "SATISFACTION",
+      "rating_pst": 30,
+      "rating_prs": 60,
+      "rating_ftr": 80,
+      "rating_byn": -10,
+      "rating_etr": 90
+    },
+    {
+      "song_id": "dematerialized",
+      "name": "Dematerialized",
+      "rating_pst": 10,
+      "rating_prs": 40,
+      "rating_ftr": 70,
+      "rating_byn": -10,
+      "rating_etr": 80
+    },
+    {
+      "song_id": "caramelpop",
+      "name": "Gimme Caramel Popcorn!",
+      "rating_pst": 20,
+      "rating_prs": 50,
+      "rating_ftr": 80,
+      "rating_byn": -10,
+      "rating_etr": 90
+    },
+    {
+      "song_id": "bangingstrike",
+      "name": "Banging Strike",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "disorder",
+      "name": "Disorder",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "antagonism",
+      "name": "Antagonism",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "Stardust Ray",
+      "name": "Stardust Ray",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "derrichter",
+      "name": "Der Richter",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "fallencut",
+      "name": "Fallen Symphony（cut ver）",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 130,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "lostrequiem",
+      "name": "Lost Requiem",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "signal",
+      "name": "signal",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": 130,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "qzkagorequiem",
+      "name": "QZKago Requiem",
+      "rating_pst": 87,
+      "rating_prs": 90,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 110
+    },
+    {
+      "song_id": "concvssion",
+      "name": "Concvssion",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "il",
+      "name": "il-artificial",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "faded",
+      "name": "Faded",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "confusion",
+      "name": "混乱~confusion",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "crosssoul",
+      "name": "Cross Soul",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "lyrith",
+      "name": "lyriths puzzle",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "swansong",
+      "name": "swan song",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "incompleteone",
+      "name": "Incomplete the one",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "flylikeyou",
+      "name": "fly like you",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "noir",
+      "name": "Noir",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "Dys",
+      "name": "Dyscontrolled Galaxy",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "fuliautobuster",
+      "name": "Fuliautobuster",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "valsqotch",
+      "name": "Valsqotch",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "valhallazero",
+      "name": "Valhalla：0",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "astaroth",
+      "name": "Astaroth",
+      "rating_pst": -10,
+      "rating_prs": 87,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "dreamaway",
+      "name": "Dream Away",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "hydra",
+      "name": "Hydra",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ark",
+      "name": "Ark",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": 120
+    },
+    {
+      "song_id": "timelimit",
+      "name": "Timelimit",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "distortedfate",
+      "name": "Distorted Fate（Cut Phase）",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "makear",
+      "name": "MAKEAR",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "bismuth",
+      "name": "Bismuth",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ramen",
+      "name": "Ramen is GOD",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "Eternity Break",
+      "name": "Eternity Break",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "qlifact",
+      "name": "Qlifact",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": 127
+    },
+    {
+      "song_id": "everlastingrain",
+      "name": "EverLastingRain",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ghv",
+      "name": "Grey Heaven",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "sat",
+      "name": "SATELLITE",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "rain",
+      "name": "Rain Shower",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "lst",
+      "name": "Reverenced Flower",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ts",
+      "name": "Tojika Sekai",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": 107
+    },
+    {
+      "song_id": "awake",
+      "name": "Awakening",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "walls",
+      "name": "Walls",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "rising",
+      "name": "Rising in the Horizon",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "rr",
+      "name": "Rrhar'il",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "135s",
+      "name": "Fire 135s",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 110
+    },
+    {
+      "song_id": "hom",
+      "name": "Halls of mirrors",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "fuliauto",
+      "name": "Fuliautoshooter",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": 97
+    },
+    {
+      "song_id": "ejjjjj",
+      "name": "Einherjar Jooooker",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "nameless",
+      "name": "Nameless Passion（Extend）",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": 107
+    },
+    {
+      "song_id": "forsakentale",
+      "name": "Forsaken Tale",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": 140
+    },
+    {
+      "song_id": "daat",
+      "name": "DA'AT-first seeker",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "qi",
+      "name": "WI'SH-upward with God",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "bodytalk",
+      "name": "Body Talk",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "mobius",
+      "name": "MOBIUS",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "tempest",
+      "name": "tempestissimo",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "kronos",
+      "name": "Kronos",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "catastrophe",
+      "name": "Catastrophe",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "blackknife",
+      "name": "Black Knife",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "eom",
+      "name": "Echoes of Memoria",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": 140
+    },
+    {
+      "song_id": "321",
+      "name": "Destruction 321",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "supernova",
+      "name": "SUPERNOVA",
+      "rating_pst": 87,
+      "rating_prs": 97,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": 130
+    },
+    {
+      "song_id": "paradise",
+      "name": "Paradise",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "rip",
+      "name": "R.I.P.",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "final",
+      "name": "Final Dancer",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "untrodden",
+      "name": "Untrodden Retribution",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "devil",
+      "name": "The Devil Incarnate",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 130,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "n00",
+      "name": "N00",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "XL",
+      "name": "XL-more dance",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "XL2",
+      "name": "XL-most dance",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "hyalouyne",
+      "name": "Hyalouyne",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "deicide",
+      "name": "Deicide",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "galacticwarzone",
+      "name": "Galactic Warzone",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": 107
+    },
+    {
+      "song_id": "freedom",
+      "name": "FREEDOM DiVE",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "surrender",
+      "name": "Surrender",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "solitarydream",
+      "name": "Solitary Dream",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "picasso",
+      "name": "Picasso",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "littleman",
+      "name": "LittleMan",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "sun",
+      "name": "Dear father",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "stasis",
+      "name": "Stasis",
+      "rating_pst": -10,
+      "rating_prs": 60,
+      "rating_ftr": 130,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "DF",
+      "name": "Distorted Fate(Full Phase)",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": 140
+    },
+    {
+      "song_id": "10dan",
+      "name": "ten dan test",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 140,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "atrr",
+      "name": "Absolute Disorder",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "killkiss",
+      "name": "KillKiSS",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "cry",
+      "name": "Spring Sun Shadow Guitar ver",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "cryc",
+      "name": "Spring Sun Shadow Piano ver",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "kks",
+      "name": "KillKiSS op ver",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 110
+    },
+    {
+      "song_id": "yinakong",
+      "name": "壱雫空",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "mxj",
+      "name": "迷星叫",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "scb",
+      "name": "诗超绊",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "roa",
+      "name": "Rite of Ascendancy",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "xx",
+      "name": "Xaleid◆scopiX",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 60,
+      "rating_byn": -10,
+      "rating_etr": 140
+    },
+    {
+      "song_id": "adust",
+      "name": "Angel Dust",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 120
+    },
+    {
+      "song_id": "grabinschriftdergotter",
+      "name": "Grabinschrift der Gotter",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "breachoffaith",
+      "name": "Breach of Faith",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "solips",
+      "name": "solips",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "II",
+      "name": "II",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "CHAOS",
+      "name": "CHAOS",
+      "rating_pst": 60,
+      "rating_prs": 87,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "x",
+      "name": "Xterfusion",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "tymt",
+      "name": "TiamaT F minor",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "hailstone",
+      "name": "Hailstone",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "vs",
+      "name": "Void Shader",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "lycoris",
+      "name": "Lycoris",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 140,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "yulinling",
+      "name": "雨霖铃",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "elis",
+      "name": "elis",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "sigma",
+      "name": "sigma",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "chongsheng",
+      "name": "重生",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "MALKUTH -The Last Ruler of Terrestrials",
+      "name": "MALKUTH -The Last Ruler of Terrestrials",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": 140
+    },
+    {
+      "song_id": "the prophet's gear",
+      "name": "The Prophet's Gear",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "hypnotize",
+      "name": "hypnotize",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "viyellasmelancholy",
+      "name": "Viyella's Melancholy",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "alea jacta est!",
+      "name": "alea jacta est!",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "felys",
+      "name": "felys final remix",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "LePorteur",
+      "name": "Le Porteur d’Ombre",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 110
+    },
+    {
+      "song_id": "rain150",
+      "name": "RAIN",
+      "rating_pst": 60,
+      "rating_prs": 87,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": 107
+    },
+    {
+      "song_id": "eligos",
+      "name": "eligos",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "automatic",
+      "name": "automatic",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ouverture",
+      "name": "Ouverture",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "Yukari_Wilddances",
+      "name": "Yukari_Wilddances",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "silhouettedance",
+      "name": "silhouettedance",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "wakeinhour",
+      "name": "Wake in Hour",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "igallta",
+      "name": "igallta",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "fallensquare",
+      "name": "Fallensquare",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "speculation",
+      "name": "speculation",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "kkss",
+      "name": "KillKiSS special ver",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "xi",
+      "name": "系",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "jf",
+      "name": "Jungfaud",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 130,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "GBCop",
+      "name": "Girls Band Cry",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "GBCop2",
+      "name": "Girls Band Cry Short Version",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "invisiblefrenzy",
+      "name": "Invisible Frenzy",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": 110
+    },
+    {
+      "song_id": "ksolution",
+      "name": "KZUNE solution",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "reflection",
+      "name": "REFLECTION",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "testifystory",
+      "name": "Testify story ver",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "qingqiu",
+      "name": "青丘",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "abysschaos",
+      "name": "Abysschaos",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "demiurge",
+      "name": "Demiurge",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 87,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "eot",
+      "name": "Essence of Twilight",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "zijie",
+      "name": "zijie+++",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "br",
+      "name": "Blastic Roixtc",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "latentkingdom",
+      "name": "Latent Kingdom",
+      "rating_pst": 60,
+      "rating_prs": 60,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "wv",
+      "name": "WorldVanquisher",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 130,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "mashup",
+      "name": "Arcaea Mashup",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "dreamland",
+      "name": "DREAMLAND",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 150,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "calamity",
+      "name": "calamity fortune",
+      "rating_pst": -10,
+      "rating_prs": 100,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": 127
+    },
+    {
+      "song_id": "i",
+      "name": "i",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "protoflicker",
+      "name": "Protoflicker",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "worldend",
+      "name": "WorldEndLoneliness Rebirth",
+      "rating_pst": -10,
+      "rating_prs": 60,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "AlterStrife",
+      "name": "Alter//Strife",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "raputa",
+      "name": "raputa",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "endtime",
+      "name": "endtime",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "Vindication",
+      "name": "Vindication",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "csqn",
+      "name": "C.S.Q.N.",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "国士无双",
+      "name": "国士无双",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "stardustray",
+      "name": "Stardust Ray Rebirth",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "worldsendblackbox",
+      "name": "WorldEndBlackbox",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "lilly",
+      "name": "lilly",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "prologue",
+      "name": "Prologue",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "无人区",
+      "name": "無人区",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "virtus",
+      "name": "ViRTUS",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "speculation2",
+      "name": "Speculation Normal ver",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "realms",
+      "name": "Realms",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "lostdesire",
+      "name": "Lost Desire",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "toy",
+      "name": "玩具协奏曲",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ds",
+      "name": "Duplicity Shade",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ourai",
+      "name": "Ourai",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "melodiniq",
+      "name": "Melodiniq",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "designant",
+      "name": "designant",
+      "rating_pst": 87,
+      "rating_prs": 90,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": 117
+    },
+    {
+      "song_id": "PRAGMATISM -RESURRECTION-",
+      "name": "PRAGMATISM -RESURRECTION-",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "hope",
+      "name": "field of hope and dream",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "avmjc",
+      "name": "Ave Mujica",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "self",
+      "name": "self-dissociation",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "endtime3",
+      "name": "endtime rebirth",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 100,
+      "rating_byn": -10,
+      "rating_etr": 120
+    },
+    {
+      "song_id": "endtimetb",
+      "name": "endtime techno break",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 147,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ob",
+      "name": "code：oblivion",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "aca",
+      "name": "Aether Crest：Celestial",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "acheron",
+      "name": "Acheron",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "666",
+      "name": "666",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ukvibro",
+      "name": "UKvirbro",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 147,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "poc",
+      "name": "power of courage",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 117
+    },
+    {
+      "song_id": "immaculate",
+      "name": "Immaculate",
+      "rating_pst": -10,
+      "rating_prs": 110,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": 110
+    },
+    {
+      "song_id": "gmgy",
+      "name": "Georgette Me,Georgette You",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 90,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "prison",
+      "name": "Imprisoned XII",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 97,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "skymusic",
+      "name": "天球のMusica",
+      "rating_pst": -10,
+      "rating_prs": 60,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "symbol1",
+      "name": "Symbol I : FIRE△",
+      "rating_pst": 60,
+      "rating_prs": 60,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "nonbreath",
+      "name": "Nonbreath",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 107,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "60s",
+      "name": "60s",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 127,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "amn",
+      "name": "Amnehilesie",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 117,
+      "rating_byn": -10,
+      "rating_etr": 127
+    },
+    {
+      "song_id": "snowdown",
+      "name": "Snow Down",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "discordia",
+      "name": "Discordia",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 137,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ad2112112",
+      "name": "ad2112112",
+      "rating_pst": 60,
+      "rating_prs": 60,
+      "rating_ftr": 110,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ttf24",
+      "name": "ttf24",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "roquira",
+      "name": "RoquiRa Between Life and Death",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 130,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "worldsendloneliness",
+      "name": "WorldEndLoneliness",
+      "rating_pst": 60,
+      "rating_prs": 60,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    },
+    {
+      "song_id": "ifishit",
+      "name": "#confl1ef",
+      "rating_pst": -10,
+      "rating_prs": -10,
+      "rating_ftr": 120,
+      "rating_byn": -10,
+      "rating_etr": -10
+    }
+  ]
+}

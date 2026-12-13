@@ -1,0 +1,12 @@
+[Unit]
+Description=SCU Maker Lab 4G swap
+After=local-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/sbin/swapon /swapfile-lab
+ExecStop=/sbin/swapoff /swapfile-lab
+
+[Install]
+WantedBy=multi-user.target

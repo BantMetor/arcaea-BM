@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-13T12:59:37.676552+00:00",
+  "input": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Final-ButtonFix3-aligned.apk",
+  "input_sha256": "1FF838BC05C05297DD8A353C08B82B54C4E275CEB4859446F27CFA55D2B77A18",
+  "remote_song_count": 127,
+  "cover_alias_entries": 0,
+  "preview_entries": 127,
+  "preview_directory": "C:\\Users\\Admin\\AppData\\Local\\Temp\\arcaea-build-resume-20261213\\previews-real",
+  "removed_signature_entries": 0,
+  "output_unsigned": "C:\\Users\\Admin\\Desktop\\Bantmetor-server-backup-20261208-101747\\arcaea-client-work\\output\\Arcaea-Local-Final-ButtonFix3-Previews-unsigned.apk",
+  "output_unsigned_bytes": 2602172010,
+  "output_unsigned_sha256": "6601E8A904654DB910D38EE053BBD1CE53E2AF48963963B6EA8D03891F783B4D"
+}

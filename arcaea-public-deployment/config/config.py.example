@@ -19,6 +19,14 @@ class Config:
     DEPLOY_MODE = "gunicorn"
     USE_PROXY_FIX = True
 
+    # This is a private server. Reinstalling a client creates a new install ID,
+    # so the upstream default of one device plus automatic banning causes
+    # false multi-device lockouts. Keep a bounded limit and recover explicitly
+    # with scripts/reset-login-lock.sh instead of banning accounts.
+    LOGIN_DEVICE_NUMBER_LIMIT = 5
+    ALLOW_LOGIN_SAME_DEVICE = True
+    ALLOW_BAN_MULTIDEVICE_USER_AUTO = False
+
     # The official client embeds a version-specific API path prefix.
     # Keep the original deployment prefix as a harmless fallback.
     GAME_API_PREFIX = [

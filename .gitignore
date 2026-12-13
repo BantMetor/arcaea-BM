@@ -20,10 +20,14 @@ arcaea-client-work/downloads/
 arcaea-client-work/output/*-unsigned.apk
 arcaea-client-work/output/*-aligned.apk
 
-# Unrelated local backup contents
+# Large local game payloads and release assets
+/bg.zip
+/to-do-songs/
+arcaea-client-work/output/*.zip
+
+# Private runtime state and secrets
 /database/
-/project/
-/system/
+/system/pm2-dump.json
 
 # IDE and OS files
 .vscode/

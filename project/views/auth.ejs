@@ -1,0 +1,132 @@
+<%- include("partials/head") %>
+    <%- include("partials/site-header") %>
+
+    <main class="auth-shell">
+      <section class="auth-intro" aria-labelledby="auth-title">
+        <div class="auth-intro-copy">
+          <p class="section-marker"><%= mode === "register" ? "新观测者" : "身份校验" %></p>
+          <h1 id="auth-title"><%= title %></h1>
+          <p class="auth-lede"><%= intro %></p>
+        </div>
+
+        <div class="auth-access" aria-label="访问范围">
+          <div class="auth-access-row">
+            <div>
+              <span class="auth-access-role">访客</span>
+              <p>阅读全部公开记录</p>
+            </div>
+            <span class="auth-access-state">开放</span>
+          </div>
+          <div class="auth-access-row">
+            <div>
+              <span class="auth-access-role">登录用户</span>
+              <p>点赞、评论与管理自己的回应</p>
+            </div>
+            <span class="auth-access-state auth-access-state-key">需身份</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-panel" aria-labelledby="auth-form-title">
+        <header class="auth-panel-heading">
+          <div>
+            <p class="section-marker"><%= mode === "register" ? "建立身份" : "身份校验" %></p>
+            <h2 id="auth-form-title"><%= mode === "register" ? "创建通行凭证" : "输入访问凭据" %></h2>
+          </div>
+          <span class="auth-channel">
+            <i aria-hidden="true"></i>
+            <%= isSecure ? "安全连接" : "测试连接" %>
+          </span>
+        </header>
+
+        <% if (!isSecure) { %>
+          <p class="form-warning">
+            当前使用 HTTP 测试入口。请勿使用常用密码，也不要在启用 HTTPS 前邀请他人注册。
+          </p>
+        <% } %>
+
+        <% if (error) { %>
+          <p class="page-error auth-error" role="alert"><%= error %></p>
+        <% } %>
+
+        <form action="/<%= mode %>" method="post">
+          <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+          <input type="hidden" name="returnTo" value="<%= returnTo %>" />
+
+          <div class="auth-field">
+            <div class="auth-field-heading">
+              <label for="username">用户名</label>
+              <span>3–24 字符</span>
+            </div>
+            <input
+              id="username"
+              name="username"
+              type="text"
+              minlength="3"
+              maxlength="24"
+              autocomplete="username"
+              autocapitalize="none"
+              spellcheck="false"
+              aria-describedby="username-note"
+              value="<%= username %>"
+              required
+            />
+            <p class="field-note" id="username-note">可使用文字、数字、下划线和连字符。</p>
+          </div>
+
+          <div class="auth-field">
+            <div class="auth-field-heading">
+              <label for="password">密码</label>
+              <span>至少 10 字符</span>
+            </div>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              minlength="10"
+              maxlength="128"
+              autocomplete="<%= mode === "register" ? "new-password" : "current-password" %>"
+              aria-describedby="password-note"
+              required
+            />
+            <p class="field-note" id="password-note">
+              <%= mode === "register" ? "密码只会保存为不可逆哈希。" : "输入创建身份时设置的密码。" %>
+            </p>
+          </div>
+
+          <% if (mode === "register") { %>
+            <div class="auth-field">
+              <div class="auth-field-heading">
+                <label for="confirmation">再次输入密码</label>
+                <span>确认凭据</span>
+              </div>
+              <input
+                id="confirmation"
+                name="confirmation"
+                type="password"
+                minlength="10"
+                maxlength="128"
+                autocomplete="new-password"
+                required
+              />
+            </div>
+          <% } %>
+
+          <button class="auth-submit" type="submit"><%= submitLabel %></button>
+        </form>
+
+        <p class="auth-switch">
+          <% if (mode === "register") { %>
+            已经有账号？<a href="/login?next=<%= encodeURIComponent(returnTo) %>">直接登录</a>
+          <% } else { %>
+            还没有账号？<a href="/register?next=<%= encodeURIComponent(returnTo) %>">建立观测身份</a>
+          <% } %>
+        </p>
+
+        <p class="auth-panel-note">阅读无需账号。身份仅用于参与回应，不会改变公开记录的可见范围。</p>
+      </section>
+    </main>
+
+    <%- include("partials/site-footer") %>
+  </body>
+</html>

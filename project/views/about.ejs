@@ -1,0 +1,48 @@
+<%- include("partials/head") %>
+    <%- include("partials/site-header") %>
+
+    <main class="journal-shell about-shell">
+      <header class="simple-page-heading">
+        <p class="section-marker">关于本站</p>
+        <h1>一座仍在<br />形成的观测站。</h1>
+      </header>
+
+      <div class="about-layout">
+        <p class="about-lead">
+          这里记录设计、代码、系统与日常判断。入口是一颗黑洞，门后是一张安静的书桌。
+        </p>
+
+        <div class="about-copy">
+          <p>
+            Bantmetor 最初只是一个用于学习服务器部署的 Node.js
+            项目。后来它逐渐变成更适合承载长期内容的空间：文章可以慢慢增加，功能也可以随着需要继续生长。
+          </p>
+          <p>
+            这个站点不追求把所有东西放进卡片。它更愿意使用清晰的排版、克制的光、真实的留白，以及少量但明确的交互。
+          </p>
+          <p>
+            博客会先成为这里的主要形态，之后可能出现工具、实验和新的收藏。它们会共享同一套视觉秩序。
+          </p>
+        </div>
+
+        <dl class="about-facts">
+          <div>
+            <dt>方向</dt>
+            <dd>记录与持续构建</dd>
+          </div>
+          <div>
+            <dt>技术</dt>
+            <dd>Node.js / EJS / WebGL</dd>
+          </div>
+          <div>
+            <dt>状态</dt>
+            <dd>仍在观测</dd>
+          </div>
+        </dl>
+      </div>
+    </main>
+
+    <%- include("partials/site-footer") %>
+    <script src="/site.js?v=<%= stylesVersion %>" defer></script>
+  </body>
+</html>
