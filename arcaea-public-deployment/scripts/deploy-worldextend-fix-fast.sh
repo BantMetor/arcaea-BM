@@ -31,32 +31,30 @@ curl -fL \
 echo "== Refreshing patched source =="
 bash scripts/prepare-source.sh
 
-container_id="$(docker compose ps -a -q arcaea)"
-if [[ -z "${container_id}" ]]; then
-    echo "Arcaea container not found." >&2
-    exit 2
+compose_file="compose.yaml"
+if [[ ! -f "${compose_file}" ]]; then
+    compose_file="docker-compose.yml"
 fi
 
-echo "== Applying source into existing image =="
-docker compose stop arcaea
-
-for path in \
-    core/download.py \
-    core/config_manager.py \
-    core/constant.py \
-    core/user.py \
-    server/purchase.py
-do
-    docker cp \
-        "app/latest version/${path}" \
-        "${container_id}:/app/${path}"
-done
-
-docker commit "${container_id}" arcaea-server:local
+cat > compose.fast.override.yaml <<'YAML'
+services:
+  arcaea:
+    volumes:
+      - "./app/latest version:/app:ro"
+YAML
 
 echo "== Restarting Arcaea =="
-docker compose up -d --no-build --force-recreate arcaea
-container_id="$(docker compose ps -q arcaea)"
+docker compose \
+    -f "${compose_file}" \
+    -f compose.fast.override.yaml \
+    up -d --no-build --force-recreate arcaea
+
+container_id="$(
+    docker compose \
+        -f "${compose_file}" \
+        -f compose.fast.override.yaml \
+        ps -q arcaea
+)"
 
 for _ in $(seq 1 30); do
     state="$(
@@ -70,10 +68,16 @@ for _ in $(seq 1 30); do
     sleep 2
 done
 
-docker compose ps arcaea
+docker compose \
+    -f "${compose_file}" \
+    -f compose.fast.override.yaml \
+    ps arcaea
 
 echo "== Download prefix in running container =="
-docker compose exec -T arcaea python -c \
+docker compose \
+    -f "${compose_file}" \
+    -f compose.fast.override.yaml \
+    exec -T arcaea python -c \
     "from core.constant import Constant; print(Constant.DOWNLOAD_LINK_PREFIX)"
 
 echo "== Single-song URL test =="

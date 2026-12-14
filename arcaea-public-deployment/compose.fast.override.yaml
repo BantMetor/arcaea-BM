@@ -1,0 +1,4 @@
+services:
+  arcaea:
+    volumes:
+      - "./app/latest version:/app:ro"
