@@ -192,8 +192,8 @@ def main() -> int:
     encoded_download = replace(
         download_path, PATCHED_DOWNLOAD_URL, CLEAN_DOWNLOAD_URL
     )
-    forced_download_urls = replace(
-        server_others_path, OLD_DOWNLOAD_FLAG, NEW_DOWNLOAD_FLAG
+    restored_download_flag = replace(
+        server_others_path, NEW_DOWNLOAD_FLAG, OLD_DOWNLOAD_FLAG
     )
 
     restored_user = replace(user_path, PATCHED_USER_PACKS, CLEAN_USER_PACKS)
@@ -215,7 +215,7 @@ def main() -> int:
         f"restored_constant={restored_constant}, "
         f"restored_download={restored_download}, "
         f"encoded_download={encoded_download}, "
-        f"forced_download_urls={forced_download_urls}, "
+        f"restored_download_flag={restored_download_flag}, "
         f"download_prefix_config={changed_download_prefix}, "
         f"download_prefix_example={changed_example_download_prefix}, "
         f"restored_user={restored_user}, "
