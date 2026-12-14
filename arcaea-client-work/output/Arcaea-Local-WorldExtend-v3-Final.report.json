@@ -1,0 +1,28 @@
+{
+  "status": "v3-installed-server-songlist-sync-required",
+  "root_cause": "pack songs incorrectly used an empty purchase field",
+  "fix": "each World Extend song now uses purchase equal to its pack ID",
+  "apk": {
+    "path": "arcaea-client-work/output/Arcaea-Local-WorldExtend-v3-Final.apk",
+    "bytes": 2602178514,
+    "sha256": "4C68BDEFE0C454B1F5E3A98277AEA28D068049ED2202C6B6A7CE590996C88C7D",
+    "signature_v2": true,
+    "signature_v3": true,
+    "device_install": "passed"
+  },
+  "server_songlist": {
+    "path": "arcaea-client-work/output/Arcaea-Local-WorldExtend-v3.songlist.json",
+    "bytes": 300592,
+    "sha256": "2D9E4F80EF55557A82F687F9E4E346B918A9B5FBAC6E86A9002C5A3498D4FDCF",
+    "song_count": 224,
+    "extend_purchase_mismatches": 0
+  },
+  "server_library": {
+    "path": "arcaea-client-work/output/arcaea-download-library-worldextend-v3.zip",
+    "bytes": 753489869,
+    "sha256": "B31FD88929DFA8EA9F3DD11B10C932A89D6B70F1C765A5041F38A75C63DDDA58"
+  },
+  "server_patch": "arcaea-public-deployment/patches/patch-worldextend-memory-grant.py",
+  "server_patch_effect": "removes the old free-pack download override; downloads now require the purchased pack",
+  "validation_pending": "install v3 songlist on the server, rebuild the container, then test Eternity Break as a single-song download"
+}

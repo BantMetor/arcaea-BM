@@ -269,7 +269,7 @@ def main() -> int:
                 }
             )
             song["set"] = pack_id
-            song["purchase"] = ""
+            song["purchase"] = pack_id
             song["world_unlock"] = False
 
         missing = sorted(set(pack_by_song) - assigned_seen)
@@ -294,7 +294,10 @@ def main() -> int:
             retained_packs.append(make_pack_entry(pack))
         packlist["packs"] = retained_packs
 
-        if len(packlist["packs"]) != len(original_pack_ids) + 4:
+        expected_pack_count = len(
+            [pack_id for pack_id in original_pack_ids if pack_id not in PACK_IDS]
+        ) + 4
+        if len(packlist["packs"]) != expected_pack_count:
             raise RuntimeError("Packlist count mismatch")
 
         for pack_id in PACK_IDS:

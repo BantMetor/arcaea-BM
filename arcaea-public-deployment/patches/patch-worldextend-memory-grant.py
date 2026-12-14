@@ -7,17 +7,17 @@ import argparse
 from pathlib import Path
 
 
-OLD_CONSTANT = "    FREE_PACK_NAME = 'base'\n"
-NEW_CONSTANT = (
+PATCHED_CONSTANT = (
     "    FREE_PACK_NAME = 'base'\n"
     "    FREE_PACK_NAMES = ('base', 'extend', 'extend_2', 'extend_3', 'extend_4')\n"
 )
-OLD_DOWNLOAD = "        if Constant.FREE_PACK_NAME == song['set']:\n"
-NEW_DOWNLOAD = (
+CLEAN_CONSTANT = "    FREE_PACK_NAME = 'base'\n"
+PATCHED_DOWNLOAD = (
     "        free_pack_names = getattr(\n"
     "            Constant, 'FREE_PACK_NAMES', {Constant.FREE_PACK_NAME})\n"
     "        if song['set'] in free_pack_names:\n"
 )
+CLEAN_DOWNLOAD = "        if Constant.FREE_PACK_NAME == song['set']:\n"
 
 # These two changes were used by the abandoned automatic-ownership approach.
 # Revert them so packs remain visible as purchasable with memories.
@@ -110,10 +110,12 @@ def main() -> int:
         if not path.is_file():
             raise FileNotFoundError(path)
 
-    if NEW_CONSTANT not in constant_path.read_text(encoding="utf-8"):
-        replace(constant_path, OLD_CONSTANT, NEW_CONSTANT)
-    if NEW_DOWNLOAD not in download_path.read_text(encoding="utf-8"):
-        replace(download_path, OLD_DOWNLOAD, NEW_DOWNLOAD)
+    restored_constant = replace(
+        constant_path, PATCHED_CONSTANT, CLEAN_CONSTANT
+    )
+    restored_download = replace(
+        download_path, PATCHED_DOWNLOAD, CLEAN_DOWNLOAD
+    )
 
     restored_user = replace(user_path, PATCHED_USER_PACKS, CLEAN_USER_PACKS)
     restored_purchase = replace(purchase_path, PATCHED_PURCHASE, CLEAN_PURCHASE)
@@ -123,6 +125,8 @@ def main() -> int:
     print(
         f"World Extend 9000-memory configuration applied to {source_root} "
         f"(default_config={changed_config}, default_example={changed_example}, "
+        f"restored_constant={restored_constant}, "
+        f"restored_download={restored_download}, "
         f"restored_user={restored_user}, "
         f"restored_purchase={restored_purchase})"
     )

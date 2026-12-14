@@ -5,7 +5,7 @@
 - 候选新增歌曲：193
 - 原有歌曲保持不变：31
 - 下载规则：歌曲级 `remote_dl`，不会按曲包整包下载
-- 曲包规则：`purchase` 为空、`world_unlock=false`，目标为自动免费显示
+- 曲包规则：歌曲 `purchase` 等于所属曲包 ID、`world_unlock=false`
 
 ## 汇总
 
