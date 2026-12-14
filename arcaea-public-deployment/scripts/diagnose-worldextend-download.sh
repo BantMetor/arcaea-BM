@@ -24,8 +24,10 @@ import json
 import os
 import sys
 import traceback
+from urllib.parse import urlsplit
 
 from core.download import DownloadList
+from core.constant import Constant
 from core.sql import Connect, MemoryDatabase
 from core.user import UserOnline
 from flask import Flask
@@ -52,6 +54,7 @@ song = next(
 )
 print("songlist_bytes", os.path.getsize(path))
 print("song", json.dumps(song, ensure_ascii=False))
+print("download_prefix", Constant.DOWNLOAD_LINK_PREFIX)
 
 with Connect(database_path) as connection:
     user_row = connection.execute(
@@ -92,6 +95,36 @@ with app.app_context():
                         1
                         for value in result.get("chart", {}).values()
                         if "url" in value
+                    ),
+                )
+                url_values = []
+                if "url" in result.get("audio", {}):
+                    url_values.append(result["audio"]["url"])
+                url_values.extend(
+                    value["url"]
+                    for value in result.get("chart", {}).values()
+                    if "url" in value
+                )
+                print(
+                    "url_origins",
+                    sorted(
+                        {
+                            (
+                                urlsplit(value).scheme,
+                                urlsplit(value).hostname,
+                                urlsplit(value).port,
+                            )
+                            for value in url_values
+                        }
+                    ),
+                )
+                print(
+                    "url_paths",
+                    sorted(
+                        {
+                            urlsplit(value).path.rstrip("/")
+                            for value in url_values
+                        }
                     ),
                 )
             except Exception:
