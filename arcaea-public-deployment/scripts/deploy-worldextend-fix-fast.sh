@@ -25,7 +25,7 @@ mkdir -p patches scripts
 
 echo "== Downloading patch =="
 curl -fL \
-    'https://cdn.jsdelivr.net/gh/BantMetor/arcaea-BM@fb076fc/arcaea-public-deployment/patches/patch-worldextend-memory-grant.py' \
+    'https://cdn.jsdelivr.net/gh/BantMetor/arcaea-BM@5f56d7e/arcaea-public-deployment/patches/patch-worldextend-memory-grant.py' \
     -o patches/patch-worldextend-memory-grant.py
 
 echo "== Refreshing patched source =="
