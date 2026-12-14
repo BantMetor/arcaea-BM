@@ -25,13 +25,18 @@ import os
 import sys
 import traceback
 
-os.chdir("/app")
-sys.path[0] = "/app"
-
 from core.download import DownloadList
 from core.sql import Connect
 from core.user import UserOnline
-from main import app
+from flask import Flask
+
+app = Flask(__name__)
+app.config["SERVER_NAME"] = "localhost"
+
+
+@app.get("/download/<path:file_path>")
+def download(file_path):
+    return file_path
 
 user_name = sys.argv[1]
 song_id = sys.argv[2]
