@@ -64,6 +64,17 @@ CLEAN_DOWNLOAD_URL = (
     "            return f'{prefix}{file_path}?t={self.token}'\n"
     "        return url_for('download', file_path=file_path, t=self.token, _external=True)\n"
 )
+OLD_DOWNLOAD_FLAG = (
+    "            x.url_flag = json.loads(request.args.get('url', 'true'))\n"
+)
+NEW_DOWNLOAD_FLAG = (
+    "            requested_url_flag = json.loads(\n"
+    "                request.args.get('url', 'true'))\n"
+    "            # The stock client can reuse the aggregate download entry directly.\n"
+    "            # Always include per-song URLs so a song card never receives a null\n"
+    "            # URL when it is pressed after the initial aggregate response.\n"
+    "            x.url_flag = True\n"
+)
 
 # These two changes were used by the abandoned automatic-ownership approach.
 # Revert them so packs remain visible as purchasable with memories.
@@ -155,6 +166,7 @@ def main() -> int:
     download_path = source_root / "core" / "download.py"
     user_path = source_root / "core" / "user.py"
     purchase_path = source_root / "server" / "purchase.py"
+    server_others_path = source_root / "server" / "others.py"
     config_path = source_root / "core" / "config_manager.py"
     example_config_path = source_root / "config.example.py"
     for path in (
@@ -162,6 +174,7 @@ def main() -> int:
         download_path,
         user_path,
         purchase_path,
+        server_others_path,
         config_path,
         example_config_path,
     ):
@@ -178,6 +191,9 @@ def main() -> int:
         replace(download_path, OLD_DOWNLOAD_IMPORTS, NEW_DOWNLOAD_IMPORTS)
     encoded_download = replace(
         download_path, PATCHED_DOWNLOAD_URL, CLEAN_DOWNLOAD_URL
+    )
+    forced_download_urls = replace(
+        server_others_path, OLD_DOWNLOAD_FLAG, NEW_DOWNLOAD_FLAG
     )
 
     restored_user = replace(user_path, PATCHED_USER_PACKS, CLEAN_USER_PACKS)
@@ -199,6 +215,7 @@ def main() -> int:
         f"restored_constant={restored_constant}, "
         f"restored_download={restored_download}, "
         f"encoded_download={encoded_download}, "
+        f"forced_download_urls={forced_download_urls}, "
         f"download_prefix_config={changed_download_prefix}, "
         f"download_prefix_example={changed_example_download_prefix}, "
         f"restored_user={restored_user}, "
