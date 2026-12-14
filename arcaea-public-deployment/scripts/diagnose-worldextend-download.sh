@@ -28,6 +28,7 @@ import traceback
 from core.download import DownloadList
 from core.sql import Connect
 from core.user import UserOnline
+from main import app
 
 user_name = sys.argv[1]
 song_id = sys.argv[2]
@@ -56,35 +57,36 @@ if user_row is None:
 user_id, resolved_name, ticket, ban_flag = user_row
 print("user", user_id, resolved_name, "ticket", ticket, "ban_flag", ban_flag)
 
-DownloadList.clear_all_cache()
-DownloadList.initialize_cache()
+with app.app_context():
+    DownloadList.clear_all_cache()
+    DownloadList.initialize_cache()
 
-with Connect(in_memory=True) as cache:
-    with Connect(database_path) as connection:
-        user = UserOnline(connection, user_id)
-        print("packs", user.packs)
-        download = DownloadList(cache, user)
-        download.song_ids = [song_id]
-        download.url_flag = True
-        try:
-            download.add_songs()
-            result = download.urls.get(song_id, {})
-            print("result_keys", sorted(result))
-            print("chart_keys", sorted(result.get("chart", {})))
-            print(
-                "audio_url_count",
-                int("url" in result.get("audio", {})),
-            )
-            print(
-                "chart_url_count",
-                sum(
-                    1
-                    for value in result.get("chart", {}).values()
-                    if "url" in value
-                ),
-            )
-        except Exception:
-            traceback.print_exc()
+    with Connect(in_memory=True) as cache:
+        with Connect(database_path) as connection:
+            user = UserOnline(connection, user_id)
+            print("packs", user.packs)
+            download = DownloadList(cache, user)
+            download.song_ids = [song_id]
+            download.url_flag = True
+            try:
+                download.add_songs()
+                result = download.urls.get(song_id, {})
+                print("result_keys", sorted(result))
+                print("chart_keys", sorted(result.get("chart", {})))
+                print(
+                    "audio_url_count",
+                    int("url" in result.get("audio", {})),
+                )
+                print(
+                    "chart_url_count",
+                    sum(
+                        1
+                        for value in result.get("chart", {}).values()
+                        if "url" in value
+                    ),
+                )
+            except Exception:
+                traceback.print_exc()
 PY
 
 echo "== Download source state =="
