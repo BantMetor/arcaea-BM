@@ -26,7 +26,7 @@ import sys
 import traceback
 
 from core.download import DownloadList
-from core.sql import Connect
+from core.sql import Connect, MemoryDatabase
 from core.user import UserOnline
 from flask import Flask
 
@@ -66,6 +66,7 @@ user_id, resolved_name, ticket, ban_flag = user_row
 print("user", user_id, resolved_name, "ticket", ticket, "ban_flag", ban_flag)
 
 with app.app_context():
+    MemoryDatabase()
     DownloadList.clear_all_cache()
     DownloadList.initialize_cache()
 
