@@ -1,8 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ROOT_DIR="${ARCAEA_DEPLOY_ROOT:-$(pwd)}"
 cd "${ROOT_DIR}"
+
+if [[ ! -f compose.yaml && ! -f compose.yml && ! -f docker-compose.yml ]]; then
+    echo "Compose file not found in ${ROOT_DIR}. Run this script from /srv/arcaea-public." >&2
+    exit 2
+fi
 
 USER_NAME="${1:-BantMetor}"
 SONG_ID="${2:-Eternity Break}"
