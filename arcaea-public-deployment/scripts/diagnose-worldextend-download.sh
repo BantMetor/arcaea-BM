@@ -25,6 +25,9 @@ import os
 import sys
 import traceback
 
+os.chdir("/app")
+sys.path[0] = "/app"
+
 from core.download import DownloadList
 from core.sql import Connect
 from core.user import UserOnline
