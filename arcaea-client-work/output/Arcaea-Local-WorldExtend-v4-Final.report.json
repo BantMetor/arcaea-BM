@@ -1,0 +1,46 @@
+{
+  "apk": "Arcaea-Local-WorldExtend-v4-Final.apk",
+  "bytes": 2602195168,
+  "sha256": "22EC09B23627D3AB845EFFFB83C78484A91135A31EDDFCB5EF43AA1E66AE21BD",
+  "source": "Arcaea-Local-WorldExtend-v3-Final.apk",
+  "signature_v2": true,
+  "signature_v3": true,
+  "certificate_matches_v3": true,
+  "zip_entries": 8417,
+  "aligned_4": true,
+  "changed_entries": [
+    "lib/arm64-v8a/libcocos2dcpp.so"
+  ],
+  "arm64_sha256": "9e1a9a8a8fa9d8b4d55ff40bfe134d7fac2a1b5c5a9273cf670926b7f586a419",
+  "unchanged": [
+    "armeabi-v7a",
+    "songlist",
+    "packlist",
+    "unlocks",
+    "AndroidManifest.xml",
+    "DEX",
+    "server v3"
+  ],
+  "offline_checks": {
+    "card_modes": 2,
+    "sid_count": 127,
+    "boundary_cases": 3
+  },
+  "device_install": "verified by sha256",
+  "device_tests": {
+    "arm64": true,
+    "single_sid_verified": [
+      "eligos",
+      "Eternity%20Break"
+    ],
+    "http_200_callbacks": {
+      "eligos": 2,
+      "Eternity Break": 2
+    },
+    "restart_cache_confirmed_by_user": true,
+    "chart_entry_confirmed_by_user": true,
+    "repeat_download_after_restart_observed": false,
+    "server_modified": false
+  },
+  "debuggable": false
+}

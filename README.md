@@ -10,7 +10,13 @@ Bantmetor 站点源码备份。APK、游戏歌曲、谱面、音频、运行数�
 
 ### 客户端
 
-最终交付包为 `Arcaea-Local-Final-ButtonFix3-Previews-aligned.apk`，已经：
+当前版本为 **World Extend v4（Android ARM64）**，继续配套 v3 服务端曲库，无需服务器升级或数据迁移。
+
+- 单曲下载只请求所选歌曲，含空格的 ID 会按 UTF-8 百分号编码。
+- 真机验证 `eligos`、`Eternity Break` 的音频和谱面均下载成功，重启后仍可进入谱面。
+- 127 首下载曲的 ID 均通过离线编码测试。32 位客户端保留 v3 行为。
+
+此前的客户端修复继续保留。
 
 - 修复下载完成后曲目按钮不消失的问题；
 - 为 127 首服务端下载型歌曲加入真实试听；
@@ -30,6 +36,8 @@ Bantmetor 站点源码备份。APK、游戏歌曲、谱面、音频、运行数�
 
 ## 交付文档阅读顺序
 
+先读 [World Extend v4 交接与验收](arcaea-client-work/WORLDEXTEND-CURRENT-HANDOFF.md) 和 [四个曲包的 193 首新增歌曲分配](arcaea-client-work/output/WorldExtend-Pack-Plan.md)。以下文档说明早期版本的构建过程。
+
 1. [下载收尾、按钮修复与试听交接](arcaea-client-work/DOWNLOAD-FINALIZER-HANDOFF.md)
 2. [大 APK、签名与下载曲库构建](arcaea-client-work/BUILD-AND-DOWNLOAD-LIBRARY.md)
 3. [客户端基础打包与社区仓库参考](arcaea-client-work/CLIENT-PACKAGING.md)
@@ -42,18 +50,30 @@ Bantmetor 站点源码备份。APK、游戏歌曲、谱面、音频、运行数�
 
 ## 最终构建元数据
 
-- [APK SHA256](arcaea-client-work/output/Arcaea-Local-Final-ButtonFix3-Previews-aligned.apk.sha256)
+- [APK SHA256](arcaea-client-work/output/Arcaea-Local-WorldExtend-v4-Final.apk.sha256)
 - [试听生成清单](arcaea-client-work/output/Arcaea-Local-Final-ButtonFix3-Previews.manifest.json)
-- [APK 构建报告](arcaea-client-work/output/Arcaea-Local-Final-ButtonFix3-Previews.report.json)
+- [APK 构建报告](arcaea-client-work/output/Arcaea-Local-WorldExtend-v4-Final.report.json)
 - [试听处理脚本](arcaea-client-work/add-download-cover-cache.py)
 
 最终 APK 的 SHA256 为：
 
 ```text
-68C6A953F260CD9788664AB16C746383FA0ACC250FE3C1CA31DCEE5244E7D9AB
+22EC09B23627D3AB845EFFFB83C78484A91135A31EDDFCB5EF43AA1E66AE21BD
 ```
 
-## 客户端构建
+## 从 v3 构建 v4
+
+使用 Python 3.11 或更新版本及本地 v3 正式 APK。[构建脚本](arcaea-client-work/build-worldextend-v4.py) 会校验输入文件哈希，输出路径必须不存在。[离线回归脚本](arcaea-client-work/check-worldextend-v4.py) 需要 Unicorn 2。
+
+```powershell
+Set-Location arcaea-client-work
+python build-worldextend-v4.py output/Arcaea-Local-WorldExtend-v3-Final.apk output/WorldExtend-v4-unsigned.apk
+python check-worldextend-v4.py output/WorldExtend-v4-unsigned.apk
+```
+
+输出已对齐，仍需使用原签名密钥在本地完成 v2/v3 签名并验证。上方 SHA256 对应已签名正式包。
+
+## 早期客户端构建
 
 构建需要用户自行合法持有的 Arcaea 7.1.0c APK，以及 README 和交接文档中
 说明的 JDK、Android build-tools、Apktool 和 Python 依赖。

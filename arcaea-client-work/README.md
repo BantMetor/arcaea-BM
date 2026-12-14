@@ -1,5 +1,7 @@
 # Arcaea 7.1.0c 本地客户端补丁
 
+当前版本为 **World Extend v4（ARM64）**。请先阅读[交接与验收](WORLDEXTEND-CURRENT-HANDOFF.md)和[从 v3 构建 v4 的步骤](../README.md#从-v3-构建-v4)。下文记录早期基础包的打包方式。
+
 这个目录包含连接 `https://arcaea.bantmetor.com` 所需的便携工具链和补丁配置。
 不包含游戏 APK、歌曲、谱面、音频或其他游戏资源。
 
@@ -18,7 +20,7 @@
 - 默认输入路径：
 
 ```text
-C:\Users\Admin\Desktop\arcaea_7.1.0c.apk
+$HOME\Desktop\arcaea_7.1.0c.apk
 ```
 
 - 文件必须具有完整的 ZIP 中央目录和 `AndroidManifest.xml`。不完整的下载不能
@@ -42,14 +44,13 @@ libcurl URL，并处理客户端 SSL certificate pinning。修改包名后可以
 完整 APK 放到默认路径后执行：
 
 ```powershell
-pwsh -NoProfile -File "C:\Users\Admin\Desktop\Bantmetor-server-backup-20261208-101747\arcaea-client-work\patch-runtime.ps1"
+pwsh -NoProfile -File ".\arcaea-client-work\patch-runtime.ps1"
 ```
 
 默认输出：
 
 ```text
-C:\Users\Admin\Desktop\Bantmetor-server-backup-20261208-101747
-  \arcaea-client-work\output\Arcaea-Local-Final.apk
+ .\arcaea-client-work\output\Arcaea-Local-Final.apk
 ```
 
 也可以显式指定输入输出：
@@ -75,18 +76,17 @@ pwsh -NoProfile -File "...\patch-runtime.ps1" `
 - Python 虚拟环境与 PyYAML
 - 已修复的 arm64 `libext.so`
 
-## 最近一次成功输出
+## 早期基础包输出
 
 ```text
 Input:
-C:\Users\Admin\Desktop\arcaea_7.1.0c.apk
+$HOME\Desktop\arcaea_7.1.0c.apk
   versionName: 7.1.0c
   versionCode: 1209904
   original package: moe.low.arc
 
 Output:
-C:\Users\Admin\Desktop\Bantmetor-server-backup-20261208-101747
-  \arcaea-client-work\output\Arcaea-Local-Final.apk
+ .\arcaea-client-work\output\Arcaea-Local-Final.apk
   package: moe.ext.arc
   label: Arcaea Local
   ABIs: arm64-v8a, armeabi-v7a
