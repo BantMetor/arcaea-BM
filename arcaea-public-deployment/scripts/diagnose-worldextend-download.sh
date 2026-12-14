@@ -32,6 +32,7 @@ from core.user import UserOnline
 user_name = sys.argv[1]
 song_id = sys.argv[2]
 path = "./database/songs/songlist"
+database_path = "/data/arcaea_database.db"
 
 with open(path, "rb") as stream:
     data = json.load(stream)
@@ -43,7 +44,7 @@ song = next(
 print("songlist_bytes", os.path.getsize(path))
 print("song", json.dumps(song, ensure_ascii=False))
 
-with Connect() as connection:
+with Connect(database_path) as connection:
     user_row = connection.execute(
         'SELECT user_id, name, ticket, ban_flag FROM "user" WHERE name=?',
         (user_name,),
@@ -59,7 +60,7 @@ DownloadList.clear_all_cache()
 DownloadList.initialize_cache()
 
 with Connect(in_memory=True) as cache:
-    with Connect() as connection:
+    with Connect(database_path) as connection:
         user = UserOnline(connection, user_id)
         print("packs", user.packs)
         download = DownloadList(cache, user)
